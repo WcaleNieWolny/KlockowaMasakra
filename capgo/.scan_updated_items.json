@@ -1,0 +1,186 @@
+{
+  "issues": [
+    {
+      "repository": {
+        "name": "capacitor-health"
+      },
+      "number": 32,
+      "title": "Feature Request: Additional Health Data Types for HealthKit/Health Connect Parity",
+      "updatedAt": "2026-02-18T02:43:57Z",
+      "url": "https://github.com/Cap-go/capacitor-health/issues/32"
+    },
+    {
+      "repository": {
+        "name": "capacitor-nfc"
+      },
+      "number": 13,
+      "title": "bug:",
+      "updatedAt": "2026-02-18T02:43:37Z",
+      "url": "https://github.com/Cap-go/capacitor-nfc/issues/13"
+    },
+    {
+      "repository": {
+        "name": "capacitor-social-login"
+      },
+      "number": 346,
+      "title": "Update FBSDKCoreKit/FBSDKLoginKit dependency from pinned 18.0.0 to ~> 18.0",
+      "updatedAt": "2026-02-18T02:43:22Z",
+      "url": "https://github.com/Cap-go/capacitor-social-login/issues/346"
+    },
+    {
+      "repository": {
+        "name": "capacitor-barometer"
+      },
+      "number": 1,
+      "title": "Works in background on ios but not android",
+      "updatedAt": "2026-02-18T01:25:25Z",
+      "url": "https://github.com/Cap-go/capacitor-barometer/issues/1"
+    },
+    {
+      "repository": {
+        "name": "capacitor-social-login"
+      },
+      "number": 192,
+      "title": "Exception raised during Facebook login verification process",
+      "updatedAt": "2026-02-18T00:08:14Z",
+      "url": "https://github.com/Cap-go/capacitor-social-login/issues/192"
+    },
+    {
+      "repository": {
+        "name": "capacitor-social-login"
+      },
+      "number": 332,
+      "title": "Question about adding more fields in accessTokenEndpoint params ; generic Oauth2",
+      "updatedAt": "2026-02-18T00:07:34Z",
+      "url": "https://github.com/Cap-go/capacitor-social-login/issues/332"
+    },
+    {
+      "repository": {
+        "name": "capacitor-social-login"
+      },
+      "number": 307,
+      "title": "bug: Sign in with Apple failed - Apple Sign-In provider is disabled. Dependencies are not available. Ensure Alamofire dependency is included in your Podfile",
+      "updatedAt": "2026-02-18T00:07:13Z",
+      "url": "https://github.com/Cap-go/capacitor-social-login/issues/307"
+    },
+    {
+      "repository": {
+        "name": "capacitor-social-login"
+      },
+      "number": 273,
+      "title": "bug: bot has upgraded dependency to beta version which breaks functionality",
+      "updatedAt": "2026-02-18T00:06:36Z",
+      "url": "https://github.com/Cap-go/capacitor-social-login/issues/273"
+    },
+    {
+      "repository": {
+        "name": "capacitor-social-login"
+      },
+      "number": 331,
+      "title": "Question on a problem with generic oauth2",
+      "updatedAt": "2026-02-18T00:05:49Z",
+      "url": "https://github.com/Cap-go/capacitor-social-login/issues/331"
+    },
+    {
+      "repository": {
+        "name": "capacitor-photo-library"
+      },
+      "number": 3,
+      "title": "bug: video selection fails with 'no such file' error",
+      "updatedAt": "2026-02-18T00:00:56Z",
+      "url": "https://github.com/Cap-go/capacitor-photo-library/issues/3"
+    }
+  ],
+  "prs": [
+    {
+      "repository": {
+        "name": "capacitor-camera-preview"
+      },
+      "number": 285,
+      "title": "chore(deps): update dependency eslint-plugin-jsdoc to v62",
+      "updatedAt": "2026-02-18T03:38:58Z",
+      "url": "https://github.com/Cap-go/capacitor-camera-preview/pull/285"
+    },
+    {
+      "repository": {
+        "name": "capacitor-health"
+      },
+      "number": 37,
+      "title": "Add 12 health data types for HealthKit/Health Connect parity",
+      "updatedAt": "2026-02-18T02:56:30Z",
+      "url": "https://github.com/Cap-go/capacitor-health/pull/37"
+    },
+    {
+      "repository": {
+        "name": "capacitor-social-login"
+      },
+      "number": 352,
+      "title": "Update Facebook SDK dependencies to use pessimistic version constraint",
+      "updatedAt": "2026-02-18T02:50:00Z",
+      "url": "https://github.com/Cap-go/capacitor-social-login/pull/352"
+    },
+    {
+      "repository": {
+        "name": "capacitor-document-scanner"
+      },
+      "number": 12,
+      "title": "chore(deps): update dependency ionic-team/capacitor-swift-pm to from: \"8.1.0\"",
+      "updatedAt": "2026-02-18T02:49:04Z",
+      "url": "https://github.com/Cap-go/capacitor-document-scanner/pull/12"
+    },
+    {
+      "repository": {
+        "name": "capacitor-nfc"
+      },
+      "number": 14,
+      "title": "Fix iOS NFCTagReaderSession blank tag detection and writability",
+      "updatedAt": "2026-02-18T02:48:46Z",
+      "url": "https://github.com/Cap-go/capacitor-nfc/pull/14"
+    },
+    {
+      "repository": {
+        "name": "capacitor-ivs-player"
+      },
+      "number": 48,
+      "title": "chore(deps): lock file maintenance",
+      "updatedAt": "2026-02-18T00:39:04Z",
+      "url": "https://github.com/Cap-go/capacitor-ivs-player/pull/48"
+    },
+    {
+      "repository": {
+        "name": "capacitor-android-age-signals"
+      },
+      "number": 10,
+      "title": "chore(deps): lock file maintenance",
+      "updatedAt": "2026-02-18T00:36:14Z",
+      "url": "https://github.com/Cap-go/capacitor-android-age-signals/pull/10"
+    },
+    {
+      "repository": {
+        "name": "capacitor-streamcall"
+      },
+      "number": 92,
+      "title": "chore(deps): update dependency @stream-io/video-react-sdk to v1.32.3",
+      "updatedAt": "2026-02-18T00:34:12Z",
+      "url": "https://github.com/Cap-go/capacitor-streamcall/pull/92"
+    },
+    {
+      "repository": {
+        "name": "capacitor-streamcall"
+      },
+      "number": 91,
+      "title": "chore(deps): update react monorepo",
+      "updatedAt": "2026-02-18T00:34:07Z",
+      "url": "https://github.com/Cap-go/capacitor-streamcall/pull/91"
+    },
+    {
+      "repository": {
+        "name": "capacitor-streamcall"
+      },
+      "number": 90,
+      "title": "chore(deps): update dependency hono to v4.11.9",
+      "updatedAt": "2026-02-18T00:34:05Z",
+      "url": "https://github.com/Cap-go/capacitor-streamcall/pull/90"
+    }
+  ]
+}

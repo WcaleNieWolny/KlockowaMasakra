@@ -1,0 +1,660 @@
+{
+  "handled": [
+    {
+      "repo": "Cap-go/capacitor-data-storage-sqlite",
+      "number": 57,
+      "action": "commented-followup-needs-repro",
+      "at": "2026-02-16T21:17:24.666Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "number": 49,
+      "action": "commented-needs-repro",
+      "at": "2026-02-16T21:17:24.666Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "number": 31,
+      "action": "commented-needs-spec",
+      "at": "2026-02-16T21:17:24.666Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "number": 3,
+      "action": "commented-needs-repro",
+      "at": "2026-02-16T21:17:24.666Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "number": 24,
+      "action": "commented-clarify-data-url-support",
+      "at": "2026-02-16T21:27:22.039Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 199,
+      "action": "commented-docs-followup-checklist",
+      "at": "2026-02-16T21:27:22.039Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-updater",
+      "number": 654,
+      "action": "commented-implementation-plan",
+      "at": "2026-02-16T21:27:22.039Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-camera-preview",
+      "number": 200,
+      "action": "commented-needs-spec-for-realtime-face",
+      "at": "2026-02-16T21:27:22.039Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "number": 47,
+      "action": "commented-needs-repro-orientation-android",
+      "at": "2026-02-16T21:38:56.777Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "number": 163,
+      "action": "commented-needs-repro-audio",
+      "at": "2026-02-16T21:38:56.777Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 26,
+      "action": "commented-feature-scope-telegram",
+      "at": "2026-02-16T21:38:56.777Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "number": 239,
+      "action": "commented-needs-android-mediasession-logs",
+      "at": "2026-02-16T21:38:56.777Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-updater",
+      "number": 165,
+      "action": "commented-needs-design-split-push-vs-wake",
+      "at": "2026-02-16T21:48:13.032Z"
+    },
+    {
+      "repo": "Cap-go/angular-data-storage-sqlite-app-starter",
+      "number": 28,
+      "action": "commented-docs-routing-clarification",
+      "at": "2026-02-16T21:48:13.032Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-data-storage-sqlite",
+      "number": 58,
+      "action": "commented-needs-ios-encryption-repro",
+      "at": "2026-02-16T21:48:13.032Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-data-storage-sqlite",
+      "number": 72,
+      "action": "commented-sqlite-vacuum-expectation",
+      "at": "2026-02-16T21:48:13.032Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "number": 5,
+      "action": "commented-feature-scope-capture-detection",
+      "at": "2026-02-16T21:48:13.032Z"
+    },
+    {
+      "repo": "Cap-go/capgo",
+      "number": 256,
+      "action": "commented-api-shape-builtin-version",
+      "at": "2026-02-16T21:57:11Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-updater",
+      "number": 392,
+      "action": "commented-phased-core-extraction-plan",
+      "at": "2026-02-16T21:57:11Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 27,
+      "action": "commented-linkedin-provider-preset-scope",
+      "at": "2026-02-16T21:57:11Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-uploader",
+      "number": 15,
+      "action": "commented-multipart-api-proposal",
+      "at": "2026-02-16T21:57:11Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-biometric",
+      "number": 46,
+      "action": "commented-generic-secure-kv-api-scope",
+      "at": "2026-02-16T21:57:11Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "number": 173,
+      "action": "commented-format-option-repro-matrix",
+      "at": "2026-02-16T22:06:49Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-updater",
+      "number": 634,
+      "action": "commented-atinstall-first-launch-isolation",
+      "at": "2026-02-16T22:06:49Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-biometric",
+      "number": 45,
+      "action": "commented-android-modality-clarification",
+      "at": "2026-02-16T22:06:49Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-uploader",
+      "number": 57,
+      "action": "commented-acknowledgeevent-api-scope",
+      "at": "2026-02-16T22:06:49Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-transitions",
+      "number": 1,
+      "action": "commented-needs-repro-tsx-createelement",
+      "at": "2026-02-16T22:18:09.707Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "number": 348,
+      "action": "commented-download-flow-spec",
+      "at": "2026-02-16T22:18:09.707Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "number": 352,
+      "action": "commented-android-telegram-oauth-workaround",
+      "at": "2026-02-16T22:18:09.707Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "number": 417,
+      "action": "commented-closemodal-strategy-proposal",
+      "at": "2026-02-16T22:18:09.707Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-document-scanner",
+      "number": 23,
+      "action": "linked-existing-pr-25-and-requested-validation",
+      "at": "2026-02-16T22:18:09.707Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "number": 167,
+      "action": "commented-playonce-api-shape",
+      "at": "2026-02-16T22:28:04.270Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "number": 207,
+      "action": "commented-needs-xcode-concurrency-log",
+      "at": "2026-02-16T22:28:04.270Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-biometric",
+      "number": 49,
+      "action": "commented-modality-vs-enrollment-api",
+      "at": "2026-02-16T22:28:04.270Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "number": 435,
+      "action": "commented-openauthsession-scope",
+      "at": "2026-02-16T22:28:04.270Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-uploader",
+      "number": 46,
+      "action": "commented-android-file-scheme-normalization",
+      "at": "2026-02-16T22:28:04.270Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-uploader",
+      "number": 75,
+      "action": "commented-ios-post-multipart-fix-path",
+      "at": "2026-02-16T22:37:28.850Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 192,
+      "action": "commented-web-facebook-popup-repro-request",
+      "at": "2026-02-16T22:37:28.850Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "number": 302,
+      "action": "commented-screenshot-api-scope-proposal",
+      "at": "2026-02-16T22:37:28.850Z"
+    },
+    {
+      "repo": "Cap-go/capgo",
+      "number": 1144,
+      "action": "commented-gb-month-acceptance-criteria",
+      "at": "2026-02-16T22:37:28.850Z"
+    },
+    {
+      "repo": "Cap-go/capgo",
+      "number": 1149,
+      "action": "commented-deletion-reminder-guardrails",
+      "at": "2026-02-16T22:37:28.850Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 341,
+      "action": "commented-web-coop-warning-repro-matrix",
+      "at": "2026-02-16T22:47:19Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-camera-preview",
+      "number": 307,
+      "action": "commented-video-quality-api-proposal",
+      "at": "2026-02-16T22:47:19Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "number": 238,
+      "action": "commented-link-to-236-and-ios-skip-debug",
+      "at": "2026-02-16T22:47:19Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-video-player",
+      "number": 3,
+      "action": "commented-stream-format-scope-clarification",
+      "at": "2026-02-16T22:47:19Z"
+    },
+    {
+      "repo": "Cap-go/hono-r2-tus-uploader",
+      "number": 6,
+      "action": "commented-tus-resume-offset-diagnostics",
+      "at": "2026-02-16T22:47:19Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-camera-preview",
+      "number": 298,
+      "action": "commented-repro-matrix-flicker-resume",
+      "at": "2026-02-16T22:59:08Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-biometric",
+      "number": 56,
+      "action": "commented-android-biometric-class-clarification",
+      "at": "2026-02-16T22:59:08Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 307,
+      "action": "commented-alamofire-clean-refresh-steps",
+      "at": "2026-02-16T22:59:08Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-camera-preview",
+      "number": 286,
+      "action": "commented-scale-mode-api-proposal",
+      "at": "2026-02-16T22:59:08Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-updater",
+      "number": 639,
+      "action": "commented-header-encoding-diagnostics",
+      "at": "2026-02-16T22:59:08Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 226,
+      "action": "commented-duplicate-link-generic-oauth-threads",
+      "at": "2026-02-16T23:07:52.918Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 238,
+      "action": "commented-needs-tiktok-v1-scope-matrix",
+      "at": "2026-02-16T23:07:52.918Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 28,
+      "action": "commented-dynamic-import-migration-requested-repro-line",
+      "at": "2026-02-16T23:07:52.918Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 70,
+      "action": "commented-broadcastchannel-vs-deeplink-decision-path",
+      "at": "2026-02-16T23:07:52.918Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 273,
+      "action": "commented-confirm-still-reproducible-on-latest",
+      "at": "2026-02-16T23:07:52.918Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-uploader",
+      "number": 67,
+      "action": "commented-null-header-guard-and-repro-requests",
+      "at": "2026-02-16T23:16:59.571Z"
+    },
+    {
+      "repo": "Cap-go/capgo",
+      "number": 1190,
+      "action": "commented-service-principal-migration-scope",
+      "at": "2026-02-16T23:16:59.571Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-llm",
+      "number": 2,
+      "action": "commented-catalyst-compile-guard-proposal",
+      "at": "2026-02-16T23:16:59.571Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-biometric",
+      "number": 65,
+      "action": "commented-additive-biometrictype-response-proposal",
+      "at": "2026-02-16T23:16:59.571Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-watch",
+      "number": 3,
+      "action": "commented-wearos-v1-scope-proposal",
+      "at": "2026-02-16T23:16:59.571Z"
+    },
+    {
+      "repo": "Cap-go/awesome-ionic",
+      "number": 30,
+      "action": "commented-icons-topic-structure-proposal",
+      "at": "2026-02-16T23:28:03.072Z"
+    },
+    {
+      "repo": "Cap-go/tailwind-capacitor",
+      "number": 47,
+      "action": "commented-minify-warning-repro-matrix",
+      "at": "2026-02-16T23:28:03.072Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-crisp",
+      "number": 131,
+      "action": "commented-tokenid-api-scope-questions",
+      "at": "2026-02-16T23:28:03.072Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-llm",
+      "number": 3,
+      "action": "commented-mlx-phased-rollout-proposal",
+      "at": "2026-02-16T23:28:03.072Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-twilio-voice",
+      "number": 6,
+      "action": "commented-speaker-routing-repro-request",
+      "at": "2026-02-16T23:28:03.072Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "number": 448,
+      "action": "opened-pr-450-androidsvg-aar-and-commented",
+      "at": "2026-02-16T23:49:23.402Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "number": 242,
+      "action": "commented-android-artwork-diagnostics",
+      "at": "2026-02-16T23:49:23.402Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-health",
+      "number": 32,
+      "action": "commented-phased-scope-and-priority-request",
+      "at": "2026-02-16T23:49:23.402Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-ibeacon",
+      "number": 21,
+      "action": "commented-regression-diagnostics-request",
+      "at": "2026-02-16T23:49:23.402Z"
+    },
+    {
+      "repo": "Cap-go/CLI",
+      "number": 468,
+      "action": "commented-crc-repro-matrix-request",
+      "at": "2026-02-16T23:49:23.402Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-photo-library",
+      "number": 2,
+      "action": "commented-needs-android14-permission-matrix",
+      "at": "2026-02-17T01:18:17.396Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-gtm",
+      "number": 8,
+      "action": "commented-ios-pod-linking-diagnostics",
+      "at": "2026-02-17T01:18:17.396Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-orientation",
+      "number": 4,
+      "action": "commented-link-to-open-pr-3-and-close-hint",
+      "at": "2026-02-17T01:18:17.396Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-video-player",
+      "number": 1,
+      "action": "commented-web-fallback-guidance-and-repro-request",
+      "at": "2026-02-17T01:18:17.396Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-background-geolocation",
+      "number": 20,
+      "action": "commented-start-stop-timestamped-repro-request",
+      "at": "2026-02-17T01:18:17.396Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 237,
+      "action": "commented-instagram-v1-scope-questions",
+      "at": "2026-02-17T01:57:59Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-updater",
+      "number": 643,
+      "action": "commented-background-runner-repro-matrix",
+      "at": "2026-02-17T01:57:59Z"
+    },
+    {
+      "repo": "Cap-go/capgo",
+      "number": 1135,
+      "action": "commented-recaptcha-v1-boundaries",
+      "at": "2026-02-17T01:57:59Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-navigation-bar",
+      "number": 167,
+      "action": "commented-dividercolor-api-proposal",
+      "at": "2026-02-17T01:57:59Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "number": 236,
+      "action": "commented-media-session-phased-scope",
+      "at": "2026-02-17T01:57:59Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-share-target",
+      "number": 1,
+      "action": "commented-cold-start-share-intent-repro-request",
+      "at": "2026-02-17T02:46:00Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-purchases",
+      "number": 145,
+      "action": "commented-subscription-plans-additive-api-proposal",
+      "at": "2026-02-17T02:46:00Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-health",
+      "number": 13,
+      "action": "commented-workout-query-v1-priority-template",
+      "at": "2026-02-17T02:46:00Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-compass",
+      "number": 4,
+      "action": "commented-sampling-interval-spec-request",
+      "at": "2026-02-17T02:46:00Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-compass",
+      "number": 1,
+      "action": "commented-build-warning-repro-request",
+      "at": "2026-02-17T02:46:00Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-admob",
+      "number": 1,
+      "action": "commented-native-ads-v1-scope-questions",
+      "at": "2026-02-17T05:48:13Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-speech-recognition",
+      "number": 1,
+      "action": "commented-upstream-pr-bridge-release-path",
+      "at": "2026-02-17T05:48:13Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-nfc",
+      "number": 5,
+      "action": "commented-write-repro-matrix-request",
+      "at": "2026-02-17T05:48:13Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-barometer",
+      "number": 1,
+      "action": "commented-android-background-sampling-clarification",
+      "at": "2026-02-17T05:48:13Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-printer",
+      "number": 1,
+      "action": "commented-large-html-print-api-scope",
+      "at": "2026-02-17T05:48:13Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-speech-recognition",
+      "number": 3,
+      "action": "commented-android-partialresults-last-token-flush",
+      "at": "2026-02-17T09:18:17Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-twilio-voice",
+      "number": 17,
+      "action": "commented-android-speaker-routing-repro-matrix",
+      "at": "2026-02-17T09:18:17Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-share-target",
+      "number": 10,
+      "action": "commented-ios-share-extension-config-checklist",
+      "at": "2026-02-17T09:18:17Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-supabase",
+      "number": 2,
+      "action": "commented-accepted-signinanonymously-v1-shape",
+      "at": "2026-02-17T09:18:17Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-nativegeocoder",
+      "number": 176,
+      "action": "commented-capacitor8-migration-checklist",
+      "at": "2026-02-17T09:18:17Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "number": 232,
+      "action": "triaged-fix-identified-remove-ios-autoplay-rate-auth-blocked-for-comment",
+      "at": "2026-02-17T15:47:29.570Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 331,
+      "action": "triaged-provided-providerid-debug-checklist-auth-blocked-for-comment",
+      "at": "2026-02-17T15:47:29.570Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 332,
+      "action": "triaged-pointed-to-additionalTokenParameters-auth-blocked-for-comment",
+      "at": "2026-02-17T15:47:29.570Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-data-storage-sqlite",
+      "number": 187,
+      "action": "triaged-sqlcipher-upgrade-scope-next-steps-auth-blocked-for-comment",
+      "at": "2026-02-17T15:47:29.570Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-is-root",
+      "number": 2,
+      "action": "triaged-docs-already-correct-suggest-close-auth-blocked-for-comment",
+      "at": "2026-02-17T15:47:29.570Z"
+    },
+    {
+      "repo": "Cap-go/chrome-ext-for-capacitor",
+      "number": 2,
+      "action": "triaged-prepared-renovate-dashboard-keep-open-comment-draft-rate-limited",
+      "at": "2026-02-17T20:20:46Z"
+    },
+    {
+      "repo": "Cap-go/demo-app",
+      "number": 4,
+      "action": "triaged-prepared-renovate-dashboard-keep-open-comment-draft-rate-limited",
+      "at": "2026-02-17T20:20:46Z"
+    },
+    {
+      "repo": "Cap-go/hono-r2-tus-uploader",
+      "number": 2,
+      "action": "triaged-prepared-renovate-dashboard-keep-open-comment-draft-rate-limited",
+      "at": "2026-02-17T20:20:46Z"
+    },
+    {
+      "repo": "Cap-go/awesome-ionic",
+      "number": 29,
+      "action": "triaged-prepared-renovate-dashboard-keep-open-comment-draft-rate-limited",
+      "at": "2026-02-17T20:20:46Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-env",
+      "number": 28,
+      "action": "triaged-prepared-cicd-diagnostics-next-steps-comment-draft-rate-limited",
+      "at": "2026-02-17T20:20:46Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-nfc",
+      "number": 13,
+      "action": "triaged-prepared-ios-tag-session-diagnostics-comment-draft-rate-limited",
+      "at": "2026-02-17T22:20:23Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "number": 346,
+      "action": "triaged-prepared-fbsdk-podspec-range-comment-draft-rate-limited",
+      "at": "2026-02-17T22:20:23Z"
+    },
+    {
+      "repo": "Cap-go/capacitor-native-biometric",
+      "number": 19,
+      "action": "triaged-prepared-renovate-dashboard-keep-open-comment-draft-rate-limited",
+      "at": "2026-02-17T22:20:23Z"
+    }
+  ],
+  "last_run_at": "2026-02-17T22:20:23Z",
+  "last_run_summary": "Triaged 3 newly-untracked issues and prepared maintainer-ready comments, but GitHub API writes are currently blocked by account rate limit (GraphQL rate limit exceeded)."
+}

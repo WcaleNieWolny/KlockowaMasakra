@@ -1,0 +1,841 @@
+{
+  "generatedAt": "2026-02-17T22:16:27.592Z",
+  "org": "Cap-go",
+  "repoCount": 120,
+  "reposWithOpenIssues": 20,
+  "openIssueCount": 45,
+  "byRepo": [
+    {
+      "repo": "Cap-go/capacitor-native-audio",
+      "count": 7,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-native-audio",
+          "number": 236,
+          "title": "Feature Request: Complete Media Session & Lock Screen Control Support",
+          "url": "https://github.com/Cap-go/capacitor-native-audio/issues/236",
+          "created_at": "2026-01-20T14:15:25Z",
+          "updated_at": "2026-02-17T01:57:53Z",
+          "author": "a-hazaiti",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-audio",
+          "number": 242,
+          "title": "bug:Android Notification Artwork Is Pixelated",
+          "url": "https://github.com/Cap-go/capacitor-native-audio/issues/242",
+          "created_at": "2026-01-28T13:10:17Z",
+          "updated_at": "2026-02-16T23:49:13Z",
+          "author": "a-hazaiti",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-audio",
+          "number": 238,
+          "title": "Bug Report: iOS Control Center Skip Forward/Backward Buttons Non-Functional",
+          "url": "https://github.com/Cap-go/capacitor-native-audio/issues/238",
+          "created_at": "2026-01-20T16:02:23Z",
+          "updated_at": "2026-02-16T22:47:09Z",
+          "author": "a-hazaiti",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-audio",
+          "number": 207,
+          "title": "xcode26 compile failed,Sending 'self' risks causing data races...",
+          "url": "https://github.com/Cap-go/capacitor-native-audio/issues/207",
+          "created_at": "2025-11-27T02:27:24Z",
+          "updated_at": "2026-02-16T22:27:55Z",
+          "author": "JansXue",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-audio",
+          "number": 167,
+          "title": "feat: playOnce() method for single-use audio files",
+          "url": "https://github.com/Cap-go/capacitor-native-audio/issues/167",
+          "created_at": "2025-05-12T09:27:49Z",
+          "updated_at": "2026-02-16T22:27:54Z",
+          "author": "stephan-fischer",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-audio",
+          "number": 239,
+          "title": "Bug Report: Android Notification Center Media Controls Not Visible",
+          "url": "https://github.com/Cap-go/capacitor-native-audio/issues/239",
+          "created_at": "2026-01-20T16:17:07Z",
+          "updated_at": "2026-02-16T21:38:50Z",
+          "author": "a-hazaiti",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-audio",
+          "number": 232,
+          "title": "Preloading remote audio plays immediately on iOS",
+          "url": "https://github.com/Cap-go/capacitor-native-audio/issues/232",
+          "created_at": "2026-01-14T13:49:54Z",
+          "updated_at": "2026-02-10T19:54:14Z",
+          "author": "a-hazaiti",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-inappbrowser",
+      "count": 6,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-inappbrowser",
+          "number": 302,
+          "title": "feat: Take Screenshot",
+          "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/302",
+          "created_at": "2025-04-30T12:49:46Z",
+          "updated_at": "2026-02-16T22:37:20Z",
+          "author": "DigitallyTailored",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-inappbrowser",
+          "number": 435,
+          "title": "Feature Request: ASWebAuthenticationSession support for OAuth flows",
+          "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/435",
+          "created_at": "2026-02-09T09:06:28Z",
+          "updated_at": "2026-02-16T22:27:57Z",
+          "author": "productdevbook",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-inappbrowser",
+          "number": 417,
+          "title": "feat: Support for `closeModal` trigger functions",
+          "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/417",
+          "created_at": "2026-01-13T10:47:26Z",
+          "updated_at": "2026-02-16T22:18:01Z",
+          "author": "gomorizsolt",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-inappbrowser",
+          "number": 352,
+          "title": "Issue: Telegram OAuth Flow on Android (Page Closing & Event Missing)",
+          "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/352",
+          "created_at": "2025-09-13T16:12:08Z",
+          "updated_at": "2026-02-16T22:18:00Z",
+          "author": "sevenkkk",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-inappbrowser",
+          "number": 348,
+          "title": "feat: download/show files from webview",
+          "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/348",
+          "created_at": "2025-09-09T10:52:34Z",
+          "updated_at": "2026-02-16T22:17:59Z",
+          "author": "josemadev",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-inappbrowser",
+          "number": 24,
+          "title": "Can i add text/html;ba64 as url?",
+          "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/24",
+          "created_at": "2023-03-02T14:13:57Z",
+          "updated_at": "2026-02-16T21:29:00Z",
+          "author": "Gautammer",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-native-biometric",
+      "count": 6,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-native-biometric",
+          "number": 65,
+          "title": "feat: reinstate the BiometricType in isAvailable response",
+          "url": "https://github.com/Cap-go/capacitor-native-biometric/issues/65",
+          "created_at": "2025-11-11T03:25:08Z",
+          "updated_at": "2026-02-17T09:44:11Z",
+          "author": "prajapatijay95",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-biometric",
+          "number": 46,
+          "title": "Allow more generic way for securely storing data",
+          "url": "https://github.com/Cap-go/capacitor-native-biometric/issues/46",
+          "created_at": "2025-02-20T00:37:11Z",
+          "updated_at": "2026-02-17T01:40:06Z",
+          "author": "co-dax",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-biometric",
+          "number": 56,
+          "title": "bug: Biometric Plugin not returning right value when Fingerprint not enabled on Android",
+          "url": "https://github.com/Cap-go/capacitor-native-biometric/issues/56",
+          "created_at": "2025-09-05T14:42:16Z",
+          "updated_at": "2026-02-16T22:58:59Z",
+          "author": "fortivait",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-biometric",
+          "number": 49,
+          "title": "bug: If the device has both fingerprint and face recognition you cannot check which on is available",
+          "url": "https://github.com/Cap-go/capacitor-native-biometric/issues/49",
+          "created_at": "2025-04-14T14:45:39Z",
+          "updated_at": "2026-02-16T22:27:56Z",
+          "author": "Epameinondas-Theodoropoulos",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-biometric",
+          "number": 45,
+          "title": "Only supports fingerprint authentication on Android",
+          "url": "https://github.com/Cap-go/capacitor-native-biometric/issues/45",
+          "created_at": "2025-02-19T22:15:40Z",
+          "updated_at": "2026-02-16T22:06:42Z",
+          "author": "co-dax",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-native-biometric",
+          "number": 19,
+          "title": "Dependency Dashboard",
+          "url": "https://github.com/Cap-go/capacitor-native-biometric/issues/19",
+          "created_at": "2024-05-27T07:56:25Z",
+          "updated_at": "2024-06-02T05:52:49Z",
+          "author": "renovate[bot]",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-camera-preview",
+      "count": 4,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-camera-preview",
+          "number": 200,
+          "title": "feat: Detect Face and face position to show some filters",
+          "url": "https://github.com/Cap-go/capacitor-camera-preview/issues/200",
+          "created_at": "2025-07-08T13:32:48Z",
+          "updated_at": "2026-02-17T07:30:32Z",
+          "author": "Saqib92",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-camera-preview",
+          "number": 286,
+          "title": "feat: Option to remove letterboxing in CameraPreview.start()",
+          "url": "https://github.com/Cap-go/capacitor-camera-preview/issues/286",
+          "created_at": "2026-01-12T14:45:34Z",
+          "updated_at": "2026-02-17T01:04:29Z",
+          "author": "caiosm1005",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-camera-preview",
+          "number": 298,
+          "title": "bug: Android Flickering on Resume.",
+          "url": "https://github.com/Cap-go/capacitor-camera-preview/issues/298",
+          "created_at": "2026-01-30T19:39:59Z",
+          "updated_at": "2026-02-16T22:58:58Z",
+          "author": "buhleryesco",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-camera-preview",
+          "number": 307,
+          "title": "feat: Is it possible to add quality for video capture?",
+          "url": "https://github.com/Cap-go/capacitor-camera-preview/issues/307",
+          "created_at": "2026-02-12T22:58:56Z",
+          "updated_at": "2026-02-16T22:47:08Z",
+          "author": "YescoSoftware",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-data-storage-sqlite",
+      "count": 4,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-data-storage-sqlite",
+          "number": 72,
+          "title": "Remove from database clear the data, but doesn't update the disk storage stats",
+          "url": "https://github.com/Cap-go/capacitor-data-storage-sqlite/issues/72",
+          "created_at": "2023-11-21T10:38:35Z",
+          "updated_at": "2026-02-16T21:48:06Z",
+          "author": "julienkermarec",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-data-storage-sqlite",
+          "number": 58,
+          "title": "on IOS when I use encryption getting this error message",
+          "url": "https://github.com/Cap-go/capacitor-data-storage-sqlite/issues/58",
+          "created_at": "2022-06-03T14:29:09Z",
+          "updated_at": "2026-02-16T21:48:05Z",
+          "author": "Web2Integrators",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-data-storage-sqlite",
+          "number": 57,
+          "title": "Set custom encryption secret",
+          "url": "https://github.com/Cap-go/capacitor-data-storage-sqlite/issues/57",
+          "created_at": "2022-05-17T11:32:35Z",
+          "updated_at": "2026-02-16T21:17:10Z",
+          "author": "majadinjar",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-data-storage-sqlite",
+          "number": 187,
+          "title": "feat:  Update SQLCipher for Android 16KB Page Size Support",
+          "url": "https://github.com/Cap-go/capacitor-data-storage-sqlite/issues/187",
+          "created_at": "2026-01-27T10:44:10Z",
+          "updated_at": "2026-01-27T10:44:10Z",
+          "author": "jberns88",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/awesome-ionic",
+      "count": 2,
+      "issues": [
+        {
+          "repo": "Cap-go/awesome-ionic",
+          "number": 30,
+          "title": "[suggestion] Create a \"Icons\" topic",
+          "url": "https://github.com/Cap-go/awesome-ionic/issues/30",
+          "created_at": "2025-01-04T09:39:04Z",
+          "updated_at": "2026-02-16T23:27:53Z",
+          "author": "robsonos",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/awesome-ionic",
+          "number": 29,
+          "title": "Dependency Dashboard",
+          "url": "https://github.com/Cap-go/awesome-ionic/issues/29",
+          "created_at": "2024-08-14T01:39:33Z",
+          "updated_at": "2025-12-30T23:36:58Z",
+          "author": "renovate[bot]",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-health",
+      "count": 2,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-health",
+          "number": 32,
+          "title": "Feature Request: Additional Health Data Types for HealthKit/Health Connect Parity",
+          "url": "https://github.com/Cap-go/capacitor-health/issues/32",
+          "created_at": "2026-01-28T12:07:14Z",
+          "updated_at": "2026-02-17T15:58:16Z",
+          "author": "Thilakforabm",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-health",
+          "number": 13,
+          "title": "feat: Add more workout types and query options",
+          "url": "https://github.com/Cap-go/capacitor-health/issues/13",
+          "created_at": "2026-01-07T13:57:51Z",
+          "updated_at": "2026-02-17T02:47:49Z",
+          "author": "atimucska",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-llm",
+      "count": 2,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-llm",
+          "number": 2,
+          "title": "bug: cannot compile Catalyst version",
+          "url": "https://github.com/Cap-go/capacitor-llm/issues/2",
+          "created_at": "2025-11-05T08:46:44Z",
+          "updated_at": "2026-02-17T11:43:23Z",
+          "author": "cschoenecker",
+          "labels": []
+        },
+        {
+          "repo": "Cap-go/capacitor-llm",
+          "number": 3,
+          "title": "Allow use Of MLX swift in iOS",
+          "url": "https://github.com/Cap-go/capacitor-llm/issues/3",
+          "created_at": "2025-11-15T04:29:55Z",
+          "updated_at": "2026-02-16T23:27:56Z",
+          "author": "riderx",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/angular-data-storage-sqlite-app-starter",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/angular-data-storage-sqlite-app-starter",
+          "number": 28,
+          "title": "provideRouter Issue",
+          "url": "https://github.com/Cap-go/angular-data-storage-sqlite-app-starter/issues/28",
+          "created_at": "2024-02-06T16:21:43Z",
+          "updated_at": "2026-02-16T21:48:04Z",
+          "author": "devkbsc",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-admob",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-admob",
+          "number": 1,
+          "title": "feat: Native Ads embedded in html like a feed",
+          "url": "https://github.com/Cap-go/capacitor-admob/issues/1",
+          "created_at": "2025-12-02T14:58:20Z",
+          "updated_at": "2026-02-17T07:43:05Z",
+          "author": "Saqib92",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-background-geolocation",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-background-geolocation",
+          "number": 20,
+          "title": "bug: \"Service already started\" when running for the first time",
+          "url": "https://github.com/Cap-go/capacitor-background-geolocation/issues/20",
+          "created_at": "2026-01-23T07:39:46Z",
+          "updated_at": "2026-02-17T01:50:30Z",
+          "author": "theabhishek2511",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-barometer",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-barometer",
+          "number": 1,
+          "title": "Works in background on ios but not android",
+          "url": "https://github.com/Cap-go/capacitor-barometer/issues/1",
+          "created_at": "2025-12-16T01:41:10Z",
+          "updated_at": "2026-02-17T05:48:05Z",
+          "author": "rgreenwood",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-compass",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-compass",
+          "number": 4,
+          "title": "compass sensor events fire too frequently",
+          "url": "https://github.com/Cap-go/capacitor-compass/issues/4",
+          "created_at": "2026-01-19T13:32:27Z",
+          "updated_at": "2026-02-17T02:47:50Z",
+          "author": "riderx",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-crisp",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-crisp",
+          "number": 131,
+          "title": "Bug: adding \"CapacitorCrisp.setTokenID()\"  for mobile devices",
+          "url": "https://github.com/Cap-go/capacitor-crisp/issues/131",
+          "created_at": "2025-08-25T19:58:55Z",
+          "updated_at": "2026-02-16T23:27:55Z",
+          "author": "livelove1987",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-document-scanner",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-document-scanner",
+          "number": 23,
+          "title": "bug: Some devices recognized as emulators -",
+          "url": "https://github.com/Cap-go/capacitor-document-scanner/issues/23",
+          "created_at": "2026-02-16T11:17:21Z",
+          "updated_at": "2026-02-17T09:13:15Z",
+          "author": "diegozangirolami",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-env",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-env",
+          "number": 28,
+          "title": "bug: latest version is not released because of ci/cd error",
+          "url": "https://github.com/Cap-go/capacitor-env/issues/28",
+          "created_at": "2026-01-26T10:39:30Z",
+          "updated_at": "2026-01-26T10:39:30Z",
+          "author": "JanStevens",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-gtm",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-gtm",
+          "number": 8,
+          "title": "bug: TAGContainerOpener class not found",
+          "url": "https://github.com/Cap-go/capacitor-gtm/issues/8",
+          "created_at": "2025-12-15T06:47:39Z",
+          "updated_at": "2026-02-17T01:18:07Z",
+          "author": "altomateadmin",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-ibeacon",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-ibeacon",
+          "number": 21,
+          "title": "iBeacon detection broken in 8.1.12 (Android) and fails to enable background mode",
+          "url": "https://github.com/Cap-go/capacitor-ibeacon/issues/21",
+          "created_at": "2026-01-28T08:42:53Z",
+          "updated_at": "2026-02-16T23:49:15Z",
+          "author": "ifrolyak",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-is-root",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-is-root",
+          "number": 2,
+          "title": "Docs seem to be wrong",
+          "url": "https://github.com/Cap-go/capacitor-is-root/issues/2",
+          "created_at": "2026-01-07T16:30:43Z",
+          "updated_at": "2026-02-16T21:32:39Z",
+          "author": "mattsputnikdigital",
+          "labels": []
+        }
+      ]
+    },
+    {
+      "repo": "Cap-go/capacitor-native-purchases",
+      "count": 1,
+      "issues": [
+        {
+          "repo": "Cap-go/capacitor-native-purchases",
+          "number": 145,
+          "title": "getProducts returns only first subscription plan per product instead of all plans",
+          "url": "https://github.com/Cap-go/capacitor-native-purchases/issues/145",
+          "created_at": "2026-01-27T19:51:58Z",
+          "updated_at": "2026-02-17T02:47:48Z",
+          "author": "rodrigoslayertech",
+          "labels": []
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "repo": "Cap-go/capacitor-nativegeocoder",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-nativegeocoder/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE13:CF82A:7B64C7:6F03F4:6994E8DB and timestamp 2026-02-17 22:16:59 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-navigation-bar",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-navigation-bar/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE17:2E14B1:791352:6C2223:6994E8DD and timestamp 2026-02-17 22:17:01 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-nfc",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-nfc/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE1B:1DD45E:6FDC57:633956:6994E8E0 and timestamp 2026-02-17 22:17:04 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-pay",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-pay/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE1F:13DAF3:7E81D8:71720B:6994E8E2 and timestamp 2026-02-17 22:17:06 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-pdf-generator",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-pdf-generator/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE24:48910:730563:661E4E:6994E8E4 and timestamp 2026-02-17 22:17:09 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-pedometer",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-pedometer/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE27:1D5140:72E302:6616C4:6994E8E7 and timestamp 2026-02-17 22:17:11 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-persistent-account",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-persistent-account/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE2B:1DD45E:700877:6361B5:6994E8E9 and timestamp 2026-02-17 22:17:13 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-photo-library",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-photo-library/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE2F:D8EF8:7B6A44:6E6F7C:6994E8EC and timestamp 2026-02-17 22:17:16 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-printer",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-printer/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE33:206AA3:928AAD:8379FD:6994E8EE and timestamp 2026-02-17 22:17:18 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-realtimekit",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-realtimekit/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE36:1FE47C:777A6B:6AB96A:6994E8F0 and timestamp 2026-02-17 22:17:21 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-ricoh360-camera-plugin",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-ricoh360-camera-plugin/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE3A:6555B:8A6355:7CE849:6994E8F3 and timestamp 2026-02-17 22:17:23 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-orientation",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-screen-orientation/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE3E:1D5140:73252C:665333:6994E8F5 and timestamp 2026-02-17 22:17:25 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-screen-recorder",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-screen-recorder/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE42:1DD45E:704433:6397FC:6994E8F8 and timestamp 2026-02-17 22:17:28 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-shake",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-shake/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE46:7A76:7BCC6B:6EA9E5:6994E8FA and timestamp 2026-02-17 22:17:30 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-share-target",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-share-target/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE49:6555B:8A9797:7D182D:6994E8FC and timestamp 2026-02-17 22:17:33 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-sim",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-sim/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE4D:D8EF8:7BC553:6EC288:6994E8FF and timestamp 2026-02-17 22:17:35 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-social-login",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-social-login/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE52:D2001:79A42F:6C6DDF:6994E901 and timestamp 2026-02-17 22:17:37 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-speech-recognition",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-speech-recognition/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE56:1A15A1:7C7023:6F721C:6994E904 and timestamp 2026-02-17 22:17:40 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-speech-synthesis",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-speech-synthesis/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE5A:13DAF3:7F37B6:7218CD:6994E907 and timestamp 2026-02-17 22:17:43 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-streamcall",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-streamcall/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE5D:1D5140:73833B:66A902:6994E909 and timestamp 2026-02-17 22:17:45 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-supabase",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-supabase/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE61:207977:7D89A8:705D90:6994E90B and timestamp 2026-02-17 22:17:47 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-textinteraction",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-textinteraction/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE67:48910:73C164:66C9A5:6994E90E and timestamp 2026-02-17 22:17:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-transitions",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-transitions/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE6B:19981D:7D8954:706974:6994E910 and timestamp 2026-02-17 22:17:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-twilio-voice",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-twilio-voice/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE6F:13DAF3:7F7294:724F0B:6994E913 and timestamp 2026-02-17 22:17:55 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-updater",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-updater/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE72:13DAF3:7F7E36:7259DE:6994E915 and timestamp 2026-02-17 22:17:57 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-uploader",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-uploader/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE76:207977:7DBE43:708D1B:6994E917 and timestamp 2026-02-17 22:17:59 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-video-player",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-video-player/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE7A:4F800:7E8883:717AE5:6994E91A and timestamp 2026-02-17 22:18:02 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-video-thumbnails",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-video-thumbnails/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE7E:D8EF8:7C49AA:6F3A23:6994E91C and timestamp 2026-02-17 22:18:04 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-volume-buttons",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-volume-buttons/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE83:207977:7DE164:70ACF2:6994E91F and timestamp 2026-02-17 22:18:07 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-watch",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-watch/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE86:2E14B1:7A47A3:6D3B27:6994E921 and timestamp 2026-02-17 22:18:09 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-webview-guardian",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-webview-guardian/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE8A:76027:7D16F5:702F76:6994E923 and timestamp 2026-02-17 22:18:11 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-wechat",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-wechat/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE8E:4F800:7EC7B0:71B4C5:6994E926 and timestamp 2026-02-17 22:18:14 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-wifi",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-wifi/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE92:1FE47C:787CE5:6BA4FA:6994E928 and timestamp 2026-02-17 22:18:17 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-youtube-player",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-youtube-player/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE96:D8EF8:7C9150:6F7B67:6994E92B and timestamp 2026-02-17 22:18:19 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capacitor-zip",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capacitor-zip/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE99:6555B:8B9C8B:7E07A6:6994E92D and timestamp 2026-02-17 22:18:21 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capgo",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capgo/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CE9D:2E14B1:7A8B75:6D785B:6994E930 and timestamp 2026-02-17 22:18:24 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capgo-sec",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capgo-sec/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEA1:1A15A1:7D4205:70310B:6994E932 and timestamp 2026-02-17 22:18:26 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/capgo-skills",
+      "error": "Command failed: gh api --paginate repos/Cap-go/capgo-skills/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEA6:D8EF8:7CBD70:6FA332:6994E935 and timestamp 2026-02-17 22:18:29 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/chrome-ext-for-capacitor",
+      "error": "Command failed: gh api --paginate repos/Cap-go/chrome-ext-for-capacitor/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEA9:1FE47C:78C287:6BE4A4:6994E937 and timestamp 2026-02-17 22:18:31 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/CLI",
+      "error": "Command failed: gh api --paginate repos/Cap-go/CLI/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEAD:D2001:7AA8DC:6D5A9E:6994E939 and timestamp 2026-02-17 22:18:33 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/deeplink-landing",
+      "error": "Command failed: gh api --paginate repos/Cap-go/deeplink-landing/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEB1:D8EF8:7CDDBF:6FC05F:6994E93C and timestamp 2026-02-17 22:18:36 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/demo-app",
+      "error": "Command failed: gh api --paginate repos/Cap-go/demo-app/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEB6:1DD45E:7171C9:64A79B:6994E93E and timestamp 2026-02-17 22:18:38 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/electron-updater",
+      "error": "Command failed: gh api --paginate repos/Cap-go/electron-updater/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEBA:D2001:7AC859:6D76F0:6994E941 and timestamp 2026-02-17 22:18:41 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/find-package-manager",
+      "error": "Command failed: gh api --paginate repos/Cap-go/find-package-manager/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEBD:76027:7DAAEC:70B56E:6994E943 and timestamp 2026-02-17 22:18:43 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/hono-r2-tus-uploader",
+      "error": "Command failed: gh api --paginate repos/Cap-go/hono-r2-tus-uploader/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEC1:1A15A1:7D9739:707DFD:6994E945 and timestamp 2026-02-17 22:18:46 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/jobs",
+      "error": "Command failed: gh api --paginate repos/Cap-go/jobs/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEC5:1FE47C:790DEA:6C290C:6994E948 and timestamp 2026-02-17 22:18:48 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/live-update-action",
+      "error": "Command failed: gh api --paginate repos/Cap-go/live-update-action/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CECB:2102DE:790F29:6C1FA4:6994E94A and timestamp 2026-02-17 22:18:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/Madeira_friends",
+      "error": "Command failed: gh api --paginate repos/Cap-go/Madeira_friends/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CECF:4F800:7F8D5E:726A70:6994E94D and timestamp 2026-02-17 22:18:53 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/plugin-standard-version",
+      "error": "Command failed: gh api --paginate repos/Cap-go/plugin-standard-version/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CED2:D2001:7B0776:6DB003:6994E94F and timestamp 2026-02-17 22:18:55 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/prettier-pretty-check",
+      "error": "Command failed: gh api --paginate repos/Cap-go/prettier-pretty-check/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CED6:2102DE:792F16:6C3CC0:6994E951 and timestamp 2026-02-17 22:18:58 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/react-data-storage-sqlite-app-starter",
+      "error": "Command failed: gh api --paginate repos/Cap-go/react-data-storage-sqlite-app-starter/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEDA:1D5140:74C712:67CDBC:6994E954 and timestamp 2026-02-17 22:19:00 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/react-datastoragesqlite-app",
+      "error": "Command failed: gh api --paginate repos/Cap-go/react-datastoragesqlite-app/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEDE:6555B:8C6E29:7EC810:6994E956 and timestamp 2026-02-17 22:19:02 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/react-native-tutorials",
+      "error": "Command failed: gh api --paginate repos/Cap-go/react-native-tutorials/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEE2:4F800:7FC9DC:72A187:6994E959 and timestamp 2026-02-17 22:19:05 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/seo-checker",
+      "error": "Command failed: gh api --paginate repos/Cap-go/seo-checker/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEE6:D8EF8:7D6D56:704394:6994E95B and timestamp 2026-02-17 22:19:07 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/standard-version-for-capacitor",
+      "error": "Command failed: gh api --paginate repos/Cap-go/standard-version-for-capacitor/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEEA:206AA3:94D55A:859570:6994E95E and timestamp 2026-02-17 22:19:10 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/supabase-d1-sync",
+      "error": "Command failed: gh api --paginate repos/Cap-go/supabase-d1-sync/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEEE:19981D:7EF55C:71B3F7:6994E960 and timestamp 2026-02-17 22:19:12 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/tailwind-capacitor",
+      "error": "Command failed: gh api --paginate repos/Cap-go/tailwind-capacitor/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEF2:D2001:7B631E:6E03EB:6994E963 and timestamp 2026-02-17 22:19:15 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/tailwindtouno",
+      "error": "Command failed: gh api --paginate repos/Cap-go/tailwindtouno/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEF6:6C545:7792F8:6A7B57:6994E965 and timestamp 2026-02-17 22:19:17 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/tauri-updater",
+      "error": "Command failed: gh api --paginate repos/Cap-go/tauri-updater/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEF9:19981D:7F16CF:71D294:6994E968 and timestamp 2026-02-17 22:19:20 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/tutorials",
+      "error": "Command failed: gh api --paginate repos/Cap-go/tutorials/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CEFD:2102DE:79A0CC:6CA513:6994E96A and timestamp 2026-02-17 22:19:22 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/vite-capacitor",
+      "error": "Command failed: gh api --paginate repos/Cap-go/vite-capacitor/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CF01:4F800:802E32:72FDEE:6994E96C and timestamp 2026-02-17 22:19:25 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/vue-data-storage-sqlite-app-starter",
+      "error": "Command failed: gh api --paginate repos/Cap-go/vue-data-storage-sqlite-app-starter/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CF05:7A76:7DFD54:70A975:6994E96F and timestamp 2026-02-17 22:19:27 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/vue-datastoragesqlite-app",
+      "error": "Command failed: gh api --paginate repos/Cap-go/vue-datastoragesqlite-app/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CF09:207977:7F6E86:7217CE:6994E971 and timestamp 2026-02-17 22:19:29 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/website",
+      "error": "Command failed: gh api --paginate repos/Cap-go/website/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CF0C:207977:7F78F6:7220FC:6994E973 and timestamp 2026-02-17 22:19:32 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    },
+    {
+      "repo": "Cap-go/worker-invoices",
+      "error": "Command failed: gh api --paginate repos/Cap-go/worker-invoices/issues?state=open&per_page=100\ngh: API rate limit exceeded for user ID 261763592. If you reach out to GitHub Support for help, please include the request ID CF10:D2001:7BBA8E:6E5390:6994E976 and timestamp 2026-02-17 22:19:34 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (HTTP 403)\n"
+    }
+  ]
+}

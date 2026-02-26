@@ -1,0 +1,602 @@
+[
+  {
+    "full_name": "Cap-go/.github",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/angular-data-storage-sqlite-app-starter",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/awesome-ionic",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-accelerometer",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-admob",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-age-range",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-alarm",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-android-age-signals",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-android-inline-install",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-android-kiosk",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-android-usagestatsmanager",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-app-tracking-transparency",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-appinsights",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-audio-recorder",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-autofill-save-password",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-background-geolocation",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-barometer",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-bluetooth-low-energy",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-brightness",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-camera-preview",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-compass",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-contacts",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-crisp",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-data-storage-sqlite",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-document-scanner",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-downloader",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-env",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-fast-sql",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-ffmpeg",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-file",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-file-compressor",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-file-picker",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-flash",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-gtm",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-health",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-home-indicator",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-ibeacon",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-in-app-review",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-inappbrowser",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-intent-launcher",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-is-root",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-ivs-player",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-jw-player",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-keep-awake",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-launch-navigator",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-light-sensor",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-live-reload",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-llm",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-media-session",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-mute",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-mux-player",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-native-audio",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-native-biometric",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-native-market",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-native-purchases",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-nativegeocoder",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-navigation-bar",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-nfc",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-pay",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-pdf-generator",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-pedometer",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-persistent-account",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-photo-library",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-printer",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-realtimekit",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-ricoh360-camera-plugin",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-screen-orientation",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-screen-recorder",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-shake",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-share-target",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-sim",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-social-login",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-speech-recognition",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-speech-synthesis",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-streamcall",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-supabase",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-textinteraction",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-transitions",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-twilio-voice",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-updater",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-uploader",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-video-player",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-video-thumbnails",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-volume-buttons",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-watch",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-webview-guardian",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-wechat",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-wifi",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-youtube-player",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capacitor-zip",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capgo",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capgo-sec",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/capgo-skills",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/chrome-ext-for-capacitor",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/CLI",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/deeplink-landing",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/demo-app",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/electron-updater",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/find-package-manager",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/hono-r2-tus-uploader",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/jobs",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/live-update-action",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/Madeira_friends",
+    "private": false,
+    "archived": true
+  },
+  {
+    "full_name": "Cap-go/plugin-standard-version",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/prettier-pretty-check",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/react-data-storage-sqlite-app-starter",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/react-datastoragesqlite-app",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/react-native-tutorials",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/seo-checker",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/standard-version-for-capacitor",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/supabase-d1-sync",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/tailwind-capacitor",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/tailwindtouno",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/tauri-updater",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/tutorials",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/vite-capacitor",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/vue-data-storage-sqlite-app-starter",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/vue-datastoragesqlite-app",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/website",
+    "private": false,
+    "archived": false
+  },
+  {
+    "full_name": "Cap-go/worker-invoices",
+    "private": false,
+    "archived": false
+  }
+]

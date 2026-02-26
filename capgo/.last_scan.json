@@ -1,0 +1,2002 @@
+[
+  {
+    "repo": "capacitor-inappbrowser",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/androidsvg-aar-duplicate-class-448",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T23:48:40Z",
+    "html_url": "https://github.com/Cap-go/capacitor-inappbrowser/actions/runs/22080920043"
+  },
+  {
+    "repo": "capacitor-inappbrowser",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "copilot/fix-android-build-duplicate-class",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T23:00:47Z",
+    "html_url": "https://github.com/Cap-go/capacitor-inappbrowser/actions/runs/22079982685"
+  },
+  {
+    "repo": "capacitor-inappbrowser",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "copilot/fix-android-build-duplicate-class",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T22:57:50Z",
+    "html_url": "https://github.com/Cap-go/capacitor-inappbrowser/actions/runs/22079922856"
+  },
+  {
+    "repo": "capacitor-inappbrowser",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T22:54:41Z",
+    "html_url": "https://github.com/Cap-go/capacitor-inappbrowser/actions/runs/22079790443"
+  },
+  {
+    "repo": "capacitor-inappbrowser",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T22:54:22Z",
+    "html_url": "https://github.com/Cap-go/capacitor-inappbrowser/actions/runs/22079789620"
+  },
+  {
+    "repo": "capacitor-inappbrowser",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T18:25:18Z",
+    "html_url": "https://github.com/Cap-go/capacitor-inappbrowser/actions/runs/22073601752"
+  },
+  {
+    "repo": "capacitor-inappbrowser",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T18:25:11Z",
+    "html_url": "https://github.com/Cap-go/capacitor-inappbrowser/actions/runs/22073601199"
+  },
+  {
+    "repo": "capacitor-transitions",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "copilot/fix-jsx-intrinsic-elements",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T23:01:27Z",
+    "html_url": "https://github.com/Cap-go/capacitor-transitions/actions/runs/22079998280"
+  },
+  {
+    "repo": "capacitor-transitions",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "copilot/fix-jsx-intrinsic-elements",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T18:30:44Z",
+    "html_url": "https://github.com/Cap-go/capacitor-transitions/actions/runs/22070066912"
+  },
+  {
+    "repo": "capacitor-transitions",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "copilot/fix-jsx-intrinsic-elements",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T16:11:13Z",
+    "html_url": "https://github.com/Cap-go/capacitor-transitions/actions/runs/22069941363"
+  },
+  {
+    "repo": "capacitor-transitions",
+    "name": "Bump version",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "main",
+    "event": "push",
+    "updated_at": "2026-02-04T02:18:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-transitions/actions/runs/21655551982"
+  },
+  {
+    "repo": "capacitor-transitions",
+    "name": "Bump version",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "main",
+    "event": "push",
+    "updated_at": "2026-01-31T23:02:14Z",
+    "html_url": "https://github.com/Cap-go/capacitor-transitions/actions/runs/21552227309"
+  },
+  {
+    "repo": "capacitor-transitions",
+    "name": "Bump version",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "main",
+    "event": "push",
+    "updated_at": "2026-01-28T17:21:11Z",
+    "html_url": "https://github.com/Cap-go/capacitor-transitions/actions/runs/21447714824"
+  },
+  {
+    "repo": "capgo",
+    "name": "Run tests",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "riderx/fix-ci-actions",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T18:41:28Z",
+    "html_url": "https://github.com/Cap-go/capgo/actions/runs/22073928687"
+  },
+  {
+    "repo": "capgo",
+    "name": "Run tests",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "riderx/fix-ci-actions",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T18:30:53Z",
+    "html_url": "https://github.com/Cap-go/capgo/actions/runs/22073733765"
+  },
+  {
+    "repo": "capacitor-pdf-generator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T18:27:47Z",
+    "html_url": "https://github.com/Cap-go/capacitor-pdf-generator/actions/runs/22073673959"
+  },
+  {
+    "repo": "capacitor-pdf-generator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T18:27:36Z",
+    "html_url": "https://github.com/Cap-go/capacitor-pdf-generator/actions/runs/22073673306"
+  },
+  {
+    "repo": "capacitor-pdf-generator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T18:23:07Z",
+    "html_url": "https://github.com/Cap-go/capacitor-pdf-generator/actions/runs/22073565428"
+  },
+  {
+    "repo": "capacitor-pdf-generator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T18:23:29Z",
+    "html_url": "https://github.com/Cap-go/capacitor-pdf-generator/actions/runs/22073564300"
+  },
+  {
+    "repo": "capacitor-camera-preview",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "copilot/add-remove-letterboxing-option",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T23:01:36Z",
+    "html_url": "https://github.com/Cap-go/capacitor-camera-preview/actions/runs/22073574249"
+  },
+  {
+    "repo": "capacitor-camera-preview",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "copilot/fix-camera-not-showing-android",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T18:22:49Z",
+    "html_url": "https://github.com/Cap-go/capacitor-camera-preview/actions/runs/22072964389"
+  },
+  {
+    "repo": "capacitor-camera-preview",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "copilot/add-remove-letterboxing-option",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T17:56:13Z",
+    "html_url": "https://github.com/Cap-go/capacitor-camera-preview/actions/runs/22072580807"
+  },
+  {
+    "repo": "capacitor-camera-preview",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T17:42:32Z",
+    "html_url": "https://github.com/Cap-go/capacitor-camera-preview/actions/runs/22072510170"
+  },
+  {
+    "repo": "capacitor-camera-preview",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T17:42:53Z",
+    "html_url": "https://github.com/Cap-go/capacitor-camera-preview/actions/runs/22072509158"
+  },
+  {
+    "repo": "capacitor-updater",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/lock-file-maintenance",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T17:36:28Z",
+    "html_url": "https://github.com/Cap-go/capacitor-updater/actions/runs/22072326096"
+  },
+  {
+    "repo": "capacitor-updater",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/lock-file-maintenance",
+    "event": "push",
+    "updated_at": "2026-02-16T17:36:13Z",
+    "html_url": "https://github.com/Cap-go/capacitor-updater/actions/runs/22072324668"
+  },
+  {
+    "repo": "capacitor-updater",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T17:35:53Z",
+    "html_url": "https://github.com/Cap-go/capacitor-updater/actions/runs/22072316238"
+  },
+  {
+    "repo": "capacitor-updater",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T17:35:47Z",
+    "html_url": "https://github.com/Cap-go/capacitor-updater/actions/runs/22072315183"
+  },
+  {
+    "repo": "capacitor-updater",
+    "name": "Build source code and test it",
+    "conclusion": "cancelled",
+    "status": "completed",
+    "branch": "renovate/lock-file-maintenance",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T17:33:15Z",
+    "html_url": "https://github.com/Cap-go/capacitor-updater/actions/runs/22072204632"
+  },
+  {
+    "repo": "capacitor-updater",
+    "name": "Build source code and test it",
+    "conclusion": "cancelled",
+    "status": "completed",
+    "branch": "renovate/lock-file-maintenance",
+    "event": "push",
+    "updated_at": "2026-02-16T17:32:37Z",
+    "html_url": "https://github.com/Cap-go/capacitor-updater/actions/runs/22072203398"
+  },
+  {
+    "repo": "capacitor-updater",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T17:31:46Z",
+    "html_url": "https://github.com/Cap-go/capacitor-updater/actions/runs/22072195801"
+  },
+  {
+    "repo": "website",
+    "name": "Typo Check",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/es-docs-capgo-app-domain-links",
+    "event": "pull_request",
+    "updated_at": "2026-02-17T02:34:11Z",
+    "html_url": "https://github.com/Cap-go/website/actions/runs/22083953277"
+  },
+  {
+    "repo": "website",
+    "name": "Typo Check",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/es-docs-capgo-app-domain-links",
+    "event": "pull_request",
+    "updated_at": "2026-02-17T02:28:37Z",
+    "html_url": "https://github.com/Cap-go/website/actions/runs/22083855984"
+  },
+  {
+    "repo": "website",
+    "name": "Typo Check",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/es-docs-capgo-app-domain-links",
+    "event": "pull_request",
+    "updated_at": "2026-02-17T02:21:56Z",
+    "html_url": "https://github.com/Cap-go/website/actions/runs/22083739640"
+  },
+  {
+    "repo": "website",
+    "name": "Typo Check",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/seobot-sync-noop-commit-failure",
+    "event": "pull_request",
+    "updated_at": "2026-02-17T01:23:24Z",
+    "html_url": "https://github.com/Cap-go/website/actions/runs/22082682248"
+  },
+  {
+    "repo": "website",
+    "name": "Check Markdown links",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "main",
+    "event": "schedule",
+    "updated_at": "2026-02-17T01:42:56Z",
+    "html_url": "https://github.com/Cap-go/website/actions/runs/22081661963"
+  },
+  {
+    "repo": "website",
+    "name": "Sync Blog Posts from SEObot",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "main",
+    "event": "schedule",
+    "updated_at": "2026-02-17T00:10:13Z",
+    "html_url": "https://github.com/Cap-go/website/actions/runs/22081309500"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/stream-io-video-react-sdk-1.x-lockfile",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T16:02:55Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/22069515916"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/stream-io-video-react-sdk-1.x-lockfile",
+    "event": "push",
+    "updated_at": "2026-02-16T16:03:52Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/22069514562"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/stream-io-video-react-sdk-1.x-lockfile",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T02:51:33Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/22048386395"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/stream-io-video-react-sdk-1.x-lockfile",
+    "event": "push",
+    "updated_at": "2026-02-16T02:51:09Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/22048384430"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/react-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T02:50:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/22048383037"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/react-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T02:50:47Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/22048382090"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/hono-4.x-lockfile",
+    "event": "pull_request",
+    "updated_at": "2026-02-12T12:59:41Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/21947347632"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/hono-4.x-lockfile",
+    "event": "push",
+    "updated_at": "2026-02-12T12:57:46Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/21947346341"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-11T23:05:44Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/21926448378"
+  },
+  {
+    "repo": "capacitor-streamcall",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-11T23:05:53Z",
+    "html_url": "https://github.com/Cap-go/capacitor-streamcall/actions/runs/21926447147"
+  },
+  {
+    "repo": "CLI",
+    "name": "Run tests",
+    "conclusion": "cancelled",
+    "status": "completed",
+    "branch": "riderx/build-output-options",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T15:28:52Z",
+    "html_url": "https://github.com/Cap-go/CLI/actions/runs/22068517999"
+  },
+  {
+    "repo": "capacitor-document-scanner",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/emulator-serial-unknown-false-positive",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T19:52:49Z",
+    "html_url": "https://github.com/Cap-go/capacitor-document-scanner/actions/runs/22075789638"
+  },
+  {
+    "repo": "capacitor-document-scanner",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/emulator-serial-unknown-false-positive",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T19:52:16Z",
+    "html_url": "https://github.com/Cap-go/capacitor-document-scanner/actions/runs/22075775383"
+  },
+  {
+    "repo": "capacitor-document-scanner",
+    "name": "Build source code and test it",
+    "conclusion": "action_required",
+    "status": "completed",
+    "branch": "fix/ios-maxnumdocuments-1-capture-block",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T15:23:11Z",
+    "html_url": "https://github.com/Cap-go/capacitor-document-scanner/actions/runs/22068385767"
+  },
+  {
+    "repo": "capacitor-document-scanner",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T15:07:31Z",
+    "html_url": "https://github.com/Cap-go/capacitor-document-scanner/actions/runs/22067784116"
+  },
+  {
+    "repo": "capacitor-document-scanner",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T15:08:38Z",
+    "html_url": "https://github.com/Cap-go/capacitor-document-scanner/actions/runs/22067783117"
+  },
+  {
+    "repo": "capacitor-document-scanner",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T15:05:46Z",
+    "html_url": "https://github.com/Cap-go/capacitor-document-scanner/actions/runs/22067676055"
+  },
+  {
+    "repo": "capacitor-document-scanner",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T15:05:24Z",
+    "html_url": "https://github.com/Cap-go/capacitor-document-scanner/actions/runs/22067674833"
+  },
+  {
+    "repo": "capacitor-twilio-voice",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:57:03Z",
+    "html_url": "https://github.com/Cap-go/capacitor-twilio-voice/actions/runs/22061734010"
+  },
+  {
+    "repo": "capacitor-twilio-voice",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:58:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-twilio-voice/actions/runs/22061732760"
+  },
+  {
+    "repo": "capacitor-twilio-voice",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:55:14Z",
+    "html_url": "https://github.com/Cap-go/capacitor-twilio-voice/actions/runs/22061613841"
+  },
+  {
+    "repo": "capacitor-twilio-voice",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:55:14Z",
+    "html_url": "https://github.com/Cap-go/capacitor-twilio-voice/actions/runs/22061612553"
+  },
+  {
+    "repo": "capacitor-appinsights",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:55:17Z",
+    "html_url": "https://github.com/Cap-go/capacitor-appinsights/actions/runs/22053564739"
+  },
+  {
+    "repo": "capacitor-appinsights",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T07:58:04Z",
+    "html_url": "https://github.com/Cap-go/capacitor-appinsights/actions/runs/22053564018"
+  },
+  {
+    "repo": "capacitor-appinsights",
+    "name": "Build and publish",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "8.0.17",
+    "event": "push",
+    "updated_at": "2026-02-16T07:45:53Z",
+    "html_url": "https://github.com/Cap-go/capacitor-appinsights/actions/runs/22053543832"
+  },
+  {
+    "repo": "capacitor-appinsights",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:05:47Z",
+    "html_url": "https://github.com/Cap-go/capacitor-appinsights/actions/runs/22052957916"
+  },
+  {
+    "repo": "capacitor-appinsights",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:07:39Z",
+    "html_url": "https://github.com/Cap-go/capacitor-appinsights/actions/runs/22052957423"
+  },
+  {
+    "repo": "capacitor-background-geolocation",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:52:27Z",
+    "html_url": "https://github.com/Cap-go/capacitor-background-geolocation/actions/runs/22061601150"
+  },
+  {
+    "repo": "capacitor-background-geolocation",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:52:13Z",
+    "html_url": "https://github.com/Cap-go/capacitor-background-geolocation/actions/runs/22061599713"
+  },
+  {
+    "repo": "capacitor-background-geolocation",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:48:37Z",
+    "html_url": "https://github.com/Cap-go/capacitor-background-geolocation/actions/runs/22061485903"
+  },
+  {
+    "repo": "capacitor-background-geolocation",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T11:49:39Z",
+    "html_url": "https://github.com/Cap-go/capacitor-background-geolocation/actions/runs/22061484376"
+  },
+  {
+    "repo": "capacitor-background-geolocation",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:49:59Z",
+    "html_url": "https://github.com/Cap-go/capacitor-background-geolocation/actions/runs/22061480679"
+  },
+  {
+    "repo": "capacitor-background-geolocation",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:48:30Z",
+    "html_url": "https://github.com/Cap-go/capacitor-background-geolocation/actions/runs/22061479477"
+  },
+  {
+    "repo": "capacitor-autofill-save-password",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:49:53Z",
+    "html_url": "https://github.com/Cap-go/capacitor-autofill-save-password/actions/runs/22061529393"
+  },
+  {
+    "repo": "capacitor-autofill-save-password",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:51:44Z",
+    "html_url": "https://github.com/Cap-go/capacitor-autofill-save-password/actions/runs/22061528087"
+  },
+  {
+    "repo": "capacitor-autofill-save-password",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:49:22Z",
+    "html_url": "https://github.com/Cap-go/capacitor-autofill-save-password/actions/runs/22061451364"
+  },
+  {
+    "repo": "capacitor-autofill-save-password",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T11:48:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-autofill-save-password/actions/runs/22061450034"
+  },
+  {
+    "repo": "capacitor-autofill-save-password",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:48:53Z",
+    "html_url": "https://github.com/Cap-go/capacitor-autofill-save-password/actions/runs/22061443478"
+  },
+  {
+    "repo": "standard-version-for-capacitor",
+    "name": "Bump version",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "main",
+    "event": "push",
+    "updated_at": "2026-02-16T11:44:18Z",
+    "html_url": "https://github.com/Cap-go/standard-version-for-capacitor/actions/runs/22061387330"
+  },
+  {
+    "repo": "capacitor-uploader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:44:39Z",
+    "html_url": "https://github.com/Cap-go/capacitor-uploader/actions/runs/22061313060"
+  },
+  {
+    "repo": "capacitor-uploader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:44:31Z",
+    "html_url": "https://github.com/Cap-go/capacitor-uploader/actions/runs/22061311829"
+  },
+  {
+    "repo": "capacitor-uploader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:42:25Z",
+    "html_url": "https://github.com/Cap-go/capacitor-uploader/actions/runs/22061245984"
+  },
+  {
+    "repo": "capacitor-uploader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:41:55Z",
+    "html_url": "https://github.com/Cap-go/capacitor-uploader/actions/runs/22061244546"
+  },
+  {
+    "repo": "capacitor-uploader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:11:09Z",
+    "html_url": "https://github.com/Cap-go/capacitor-uploader/actions/runs/22054300035"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:39:04Z",
+    "html_url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22061130514"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:38:59Z",
+    "html_url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22061129360"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:35:53Z",
+    "html_url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22061041978"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:34:11Z",
+    "html_url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22061041024"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:17:33Z",
+    "html_url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22053081249"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T07:17:33Z",
+    "html_url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22053080553"
+  },
+  {
+    "repo": "capacitor-realtimekit",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:35:27Z",
+    "html_url": "https://github.com/Cap-go/capacitor-realtimekit/actions/runs/22061083478"
+  },
+  {
+    "repo": "capacitor-realtimekit",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:35:34Z",
+    "html_url": "https://github.com/Cap-go/capacitor-realtimekit/actions/runs/22061082335"
+  },
+  {
+    "repo": "capacitor-realtimekit",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:32:50Z",
+    "html_url": "https://github.com/Cap-go/capacitor-realtimekit/actions/runs/22060951832"
+  },
+  {
+    "repo": "capacitor-realtimekit",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T11:33:36Z",
+    "html_url": "https://github.com/Cap-go/capacitor-realtimekit/actions/runs/22060950559"
+  },
+  {
+    "repo": "capacitor-realtimekit",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:31:02Z",
+    "html_url": "https://github.com/Cap-go/capacitor-realtimekit/actions/runs/22060944737"
+  },
+  {
+    "repo": "capacitor-native-audio",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:22:01Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-audio/actions/runs/22060653710"
+  },
+  {
+    "repo": "capacitor-native-audio",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:22:35Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-audio/actions/runs/22060652793"
+  },
+  {
+    "repo": "capacitor-native-audio",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T11:18:54Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-audio/actions/runs/22060539546"
+  },
+  {
+    "repo": "capacitor-native-audio",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T11:18:31Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-audio/actions/runs/22060538429"
+  },
+  {
+    "repo": "capacitor-native-audio",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T06:53:37Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-audio/actions/runs/22052878550"
+  },
+  {
+    "repo": "capacitor-native-audio",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T06:52:07Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-audio/actions/runs/22052877448"
+  },
+  {
+    "repo": "capacitor-home-indicator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:09:04Z",
+    "html_url": "https://github.com/Cap-go/capacitor-home-indicator/actions/runs/22054667340"
+  },
+  {
+    "repo": "capacitor-home-indicator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:14:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-home-indicator/actions/runs/22054666459"
+  },
+  {
+    "repo": "capacitor-home-indicator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:40:38Z",
+    "html_url": "https://github.com/Cap-go/capacitor-home-indicator/actions/runs/22053174942"
+  },
+  {
+    "repo": "capacitor-home-indicator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:49:14Z",
+    "html_url": "https://github.com/Cap-go/capacitor-home-indicator/actions/runs/22053174451"
+  },
+  {
+    "repo": "capacitor-home-indicator",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:28:50Z",
+    "html_url": "https://github.com/Cap-go/capacitor-home-indicator/actions/runs/22053170134"
+  },
+  {
+    "repo": "capacitor-fast-sql",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:10:39Z",
+    "html_url": "https://github.com/Cap-go/capacitor-fast-sql/actions/runs/22054653388"
+  },
+  {
+    "repo": "capacitor-fast-sql",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:13:50Z",
+    "html_url": "https://github.com/Cap-go/capacitor-fast-sql/actions/runs/22054652498"
+  },
+  {
+    "repo": "capacitor-fast-sql",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:10:39Z",
+    "html_url": "https://github.com/Cap-go/capacitor-fast-sql/actions/runs/22053325203"
+  },
+  {
+    "repo": "capacitor-fast-sql",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T08:02:39Z",
+    "html_url": "https://github.com/Cap-go/capacitor-fast-sql/actions/runs/22053324402"
+  },
+  {
+    "repo": "capacitor-fast-sql",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:09:16Z",
+    "html_url": "https://github.com/Cap-go/capacitor-fast-sql/actions/runs/22053319857"
+  },
+  {
+    "repo": "capacitor-navigation-bar",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:07:59Z",
+    "html_url": "https://github.com/Cap-go/capacitor-navigation-bar/actions/runs/22054652610"
+  },
+  {
+    "repo": "capacitor-navigation-bar",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:11:21Z",
+    "html_url": "https://github.com/Cap-go/capacitor-navigation-bar/actions/runs/22054651259"
+  },
+  {
+    "repo": "capacitor-navigation-bar",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:45:06Z",
+    "html_url": "https://github.com/Cap-go/capacitor-navigation-bar/actions/runs/22053273644"
+  },
+  {
+    "repo": "capacitor-navigation-bar",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:57:27Z",
+    "html_url": "https://github.com/Cap-go/capacitor-navigation-bar/actions/runs/22053272646"
+  },
+  {
+    "repo": "capacitor-navigation-bar",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:40:23Z",
+    "html_url": "https://github.com/Cap-go/capacitor-navigation-bar/actions/runs/22053267443"
+  },
+  {
+    "repo": "capacitor-native-purchases",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:09:47Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-purchases/actions/runs/22054632428"
+  },
+  {
+    "repo": "capacitor-native-purchases",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:10:23Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-purchases/actions/runs/22054631666"
+  },
+  {
+    "repo": "capacitor-native-purchases",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:50:04Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-purchases/actions/runs/22053272172"
+  },
+  {
+    "repo": "capacitor-native-purchases",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:54:19Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-purchases/actions/runs/22053271193"
+  },
+  {
+    "repo": "capacitor-native-purchases",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:40:07Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-purchases/actions/runs/22053267358"
+  },
+  {
+    "repo": "capacitor-flash",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:12:20Z",
+    "html_url": "https://github.com/Cap-go/capacitor-flash/actions/runs/22054454034"
+  },
+  {
+    "repo": "capacitor-flash",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:06:56Z",
+    "html_url": "https://github.com/Cap-go/capacitor-flash/actions/runs/22054453334"
+  },
+  {
+    "repo": "capacitor-flash",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:03:06Z",
+    "html_url": "https://github.com/Cap-go/capacitor-flash/actions/runs/22053273416"
+  },
+  {
+    "repo": "capacitor-flash",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:49:06Z",
+    "html_url": "https://github.com/Cap-go/capacitor-flash/actions/runs/22053272415"
+  },
+  {
+    "repo": "capacitor-flash",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:49:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-flash/actions/runs/22053267566"
+  },
+  {
+    "repo": "capacitor-persistent-account",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:12:35Z",
+    "html_url": "https://github.com/Cap-go/capacitor-persistent-account/actions/runs/22054364910"
+  },
+  {
+    "repo": "capacitor-persistent-account",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:07:46Z",
+    "html_url": "https://github.com/Cap-go/capacitor-persistent-account/actions/runs/22054363856"
+  },
+  {
+    "repo": "capacitor-persistent-account",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:10:41Z",
+    "html_url": "https://github.com/Cap-go/capacitor-persistent-account/actions/runs/22053040989"
+  },
+  {
+    "repo": "capacitor-persistent-account",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:24:20Z",
+    "html_url": "https://github.com/Cap-go/capacitor-persistent-account/actions/runs/22053040163"
+  },
+  {
+    "repo": "capacitor-persistent-account",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:20:33Z",
+    "html_url": "https://github.com/Cap-go/capacitor-persistent-account/actions/runs/22053034980"
+  },
+  {
+    "repo": "capacitor-mute",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:10:27Z",
+    "html_url": "https://github.com/Cap-go/capacitor-mute/actions/runs/22054364385"
+  },
+  {
+    "repo": "capacitor-mute",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:06:40Z",
+    "html_url": "https://github.com/Cap-go/capacitor-mute/actions/runs/22054363621"
+  },
+  {
+    "repo": "capacitor-mute",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:43:03Z",
+    "html_url": "https://github.com/Cap-go/capacitor-mute/actions/runs/22053206465"
+  },
+  {
+    "repo": "capacitor-mute",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:48:15Z",
+    "html_url": "https://github.com/Cap-go/capacitor-mute/actions/runs/22053205712"
+  },
+  {
+    "repo": "capacitor-mute",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:34:57Z",
+    "html_url": "https://github.com/Cap-go/capacitor-mute/actions/runs/22053201695"
+  },
+  {
+    "repo": "capacitor-screen-recorder",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:05:14Z",
+    "html_url": "https://github.com/Cap-go/capacitor-screen-recorder/actions/runs/22054363878"
+  },
+  {
+    "repo": "capacitor-screen-recorder",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:05:25Z",
+    "html_url": "https://github.com/Cap-go/capacitor-screen-recorder/actions/runs/22054363131"
+  },
+  {
+    "repo": "capacitor-screen-recorder",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:21:20Z",
+    "html_url": "https://github.com/Cap-go/capacitor-screen-recorder/actions/runs/22053110783"
+  },
+  {
+    "repo": "capacitor-screen-recorder",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:22:59Z",
+    "html_url": "https://github.com/Cap-go/capacitor-screen-recorder/actions/runs/22053109785"
+  },
+  {
+    "repo": "capacitor-screen-recorder",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:15:47Z",
+    "html_url": "https://github.com/Cap-go/capacitor-screen-recorder/actions/runs/22053104729"
+  },
+  {
+    "repo": "capacitor-android-usagestatsmanager",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:07:16Z",
+    "html_url": "https://github.com/Cap-go/capacitor-android-usagestatsmanager/actions/runs/22054363044"
+  },
+  {
+    "repo": "capacitor-android-usagestatsmanager",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:08:54Z",
+    "html_url": "https://github.com/Cap-go/capacitor-android-usagestatsmanager/actions/runs/22054362111"
+  },
+  {
+    "repo": "capacitor-android-usagestatsmanager",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:51:23Z",
+    "html_url": "https://github.com/Cap-go/capacitor-android-usagestatsmanager/actions/runs/22053246020"
+  },
+  {
+    "repo": "capacitor-android-usagestatsmanager",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:50:51Z",
+    "html_url": "https://github.com/Cap-go/capacitor-android-usagestatsmanager/actions/runs/22053245282"
+  },
+  {
+    "repo": "capacitor-android-usagestatsmanager",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:51:51Z",
+    "html_url": "https://github.com/Cap-go/capacitor-android-usagestatsmanager/actions/runs/22053240212"
+  },
+  {
+    "repo": "capacitor-downloader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:01:04Z",
+    "html_url": "https://github.com/Cap-go/capacitor-downloader/actions/runs/22054316298"
+  },
+  {
+    "repo": "capacitor-downloader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:03:36Z",
+    "html_url": "https://github.com/Cap-go/capacitor-downloader/actions/runs/22054315525"
+  },
+  {
+    "repo": "capacitor-downloader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:51:09Z",
+    "html_url": "https://github.com/Cap-go/capacitor-downloader/actions/runs/22053209176"
+  },
+  {
+    "repo": "capacitor-downloader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:47:19Z",
+    "html_url": "https://github.com/Cap-go/capacitor-downloader/actions/runs/22053208408"
+  },
+  {
+    "repo": "capacitor-downloader",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:40:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-downloader/actions/runs/22053203030"
+  },
+  {
+    "repo": "capacitor-native-market",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:01:13Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-market/actions/runs/22054314955"
+  },
+  {
+    "repo": "capacitor-native-market",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T07:58:06Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-market/actions/runs/22054314223"
+  },
+  {
+    "repo": "capacitor-native-market",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:29:22Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-market/actions/runs/22053145205"
+  },
+  {
+    "repo": "capacitor-native-market",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:26:22Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-market/actions/runs/22053144589"
+  },
+  {
+    "repo": "capacitor-native-market",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:26:28Z",
+    "html_url": "https://github.com/Cap-go/capacitor-native-market/actions/runs/22053139789"
+  },
+  {
+    "repo": "capacitor-share-target",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:03:57Z",
+    "html_url": "https://github.com/Cap-go/capacitor-share-target/actions/runs/22054314390"
+  },
+  {
+    "repo": "capacitor-share-target",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T07:58:56Z",
+    "html_url": "https://github.com/Cap-go/capacitor-share-target/actions/runs/22054313666"
+  },
+  {
+    "repo": "capacitor-share-target",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:46:02Z",
+    "html_url": "https://github.com/Cap-go/capacitor-share-target/actions/runs/22053172325"
+  },
+  {
+    "repo": "capacitor-share-target",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:45:19Z",
+    "html_url": "https://github.com/Cap-go/capacitor-share-target/actions/runs/22053171682"
+  },
+  {
+    "repo": "capacitor-share-target",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:34:01Z",
+    "html_url": "https://github.com/Cap-go/capacitor-share-target/actions/runs/22053166187"
+  },
+  {
+    "repo": "capacitor-file-compressor",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:03:08Z",
+    "html_url": "https://github.com/Cap-go/capacitor-file-compressor/actions/runs/22054294299"
+  },
+  {
+    "repo": "capacitor-file-compressor",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T07:57:58Z",
+    "html_url": "https://github.com/Cap-go/capacitor-file-compressor/actions/runs/22054293345"
+  },
+  {
+    "repo": "capacitor-file-compressor",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:24:45Z",
+    "html_url": "https://github.com/Cap-go/capacitor-file-compressor/actions/runs/22053143698"
+  },
+  {
+    "repo": "capacitor-file-compressor",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:22:21Z",
+    "html_url": "https://github.com/Cap-go/capacitor-file-compressor/actions/runs/22053143195"
+  },
+  {
+    "repo": "capacitor-file-compressor",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:35:51Z",
+    "html_url": "https://github.com/Cap-go/capacitor-file-compressor/actions/runs/22053137553"
+  },
+  {
+    "repo": "capacitor-ibeacon",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:08:20Z",
+    "html_url": "https://github.com/Cap-go/capacitor-ibeacon/actions/runs/22054275659"
+  },
+  {
+    "repo": "capacitor-ibeacon",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:03:15Z",
+    "html_url": "https://github.com/Cap-go/capacitor-ibeacon/actions/runs/22054275020"
+  },
+  {
+    "repo": "capacitor-ibeacon",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:25:59Z",
+    "html_url": "https://github.com/Cap-go/capacitor-ibeacon/actions/runs/22053143752"
+  },
+  {
+    "repo": "capacitor-ibeacon",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:24:43Z",
+    "html_url": "https://github.com/Cap-go/capacitor-ibeacon/actions/runs/22053142910"
+  },
+  {
+    "repo": "capacitor-ibeacon",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:26:18Z",
+    "html_url": "https://github.com/Cap-go/capacitor-ibeacon/actions/runs/22053138896"
+  },
+  {
+    "repo": "capacitor-youtube-player",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:07:31Z",
+    "html_url": "https://github.com/Cap-go/capacitor-youtube-player/actions/runs/22054275854"
+  },
+  {
+    "repo": "capacitor-youtube-player",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T07:59:41Z",
+    "html_url": "https://github.com/Cap-go/capacitor-youtube-player/actions/runs/22054275131"
+  },
+  {
+    "repo": "capacitor-youtube-player",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:32:51Z",
+    "html_url": "https://github.com/Cap-go/capacitor-youtube-player/actions/runs/22053181221"
+  },
+  {
+    "repo": "capacitor-youtube-player",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:56:15Z",
+    "html_url": "https://github.com/Cap-go/capacitor-youtube-player/actions/runs/22053179984"
+  },
+  {
+    "repo": "capacitor-youtube-player",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:34:06Z",
+    "html_url": "https://github.com/Cap-go/capacitor-youtube-player/actions/runs/22053173346"
+  },
+  {
+    "repo": "capacitor-health",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/kotlinx-coroutines-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:58:27Z",
+    "html_url": "https://github.com/Cap-go/capacitor-health/actions/runs/22054258029"
+  },
+  {
+    "repo": "capacitor-health",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/kotlinx-coroutines-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:58:44Z",
+    "html_url": "https://github.com/Cap-go/capacitor-health/actions/runs/22054257202"
+  },
+  {
+    "repo": "capacitor-health",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:54:24Z",
+    "html_url": "https://github.com/Cap-go/capacitor-health/actions/runs/22054256538"
+  },
+  {
+    "repo": "capacitor-health",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T07:53:44Z",
+    "html_url": "https://github.com/Cap-go/capacitor-health/actions/runs/22054255869"
+  },
+  {
+    "repo": "capacitor-health",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/androidx.health.connect-connect-client-1.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:51:59Z",
+    "html_url": "https://github.com/Cap-go/capacitor-health/actions/runs/22054255577"
+  },
+  {
+    "repo": "capacitor-health",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/androidx.health.connect-connect-client-1.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:04:40Z",
+    "html_url": "https://github.com/Cap-go/capacitor-health/actions/runs/22054254802"
+  },
+  {
+    "repo": "capacitor-health",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:44:05Z",
+    "html_url": "https://github.com/Cap-go/capacitor-health/actions/runs/22053112984"
+  },
+  {
+    "repo": "capacitor-crisp",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:06:12Z",
+    "html_url": "https://github.com/Cap-go/capacitor-crisp/actions/runs/22054255342"
+  },
+  {
+    "repo": "capacitor-crisp",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:02:17Z",
+    "html_url": "https://github.com/Cap-go/capacitor-crisp/actions/runs/22054254389"
+  },
+  {
+    "repo": "capacitor-crisp",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:37:50Z",
+    "html_url": "https://github.com/Cap-go/capacitor-crisp/actions/runs/22053110270"
+  },
+  {
+    "repo": "capacitor-crisp",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:29:31Z",
+    "html_url": "https://github.com/Cap-go/capacitor-crisp/actions/runs/22053109456"
+  },
+  {
+    "repo": "capacitor-crisp",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:15:46Z",
+    "html_url": "https://github.com/Cap-go/capacitor-crisp/actions/runs/22053104775"
+  },
+  {
+    "repo": "capacitor-gtm",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:10:28Z",
+    "html_url": "https://github.com/Cap-go/capacitor-gtm/actions/runs/22054254283"
+  },
+  {
+    "repo": "capacitor-gtm",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:04:41Z",
+    "html_url": "https://github.com/Cap-go/capacitor-gtm/actions/runs/22054253377"
+  },
+  {
+    "repo": "capacitor-gtm",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:31:38Z",
+    "html_url": "https://github.com/Cap-go/capacitor-gtm/actions/runs/22053110489"
+  },
+  {
+    "repo": "capacitor-gtm",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:34:00Z",
+    "html_url": "https://github.com/Cap-go/capacitor-gtm/actions/runs/22053109928"
+  },
+  {
+    "repo": "capacitor-gtm",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:23:19Z",
+    "html_url": "https://github.com/Cap-go/capacitor-gtm/actions/runs/22053104212"
+  },
+  {
+    "repo": "capacitor-env",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:52:11Z",
+    "html_url": "https://github.com/Cap-go/capacitor-env/actions/runs/22054237255"
+  },
+  {
+    "repo": "capacitor-env",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:09:51Z",
+    "html_url": "https://github.com/Cap-go/capacitor-env/actions/runs/22054236490"
+  },
+  {
+    "repo": "capacitor-env",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:25:14Z",
+    "html_url": "https://github.com/Cap-go/capacitor-env/actions/runs/22053148386"
+  },
+  {
+    "repo": "capacitor-env",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:38:29Z",
+    "html_url": "https://github.com/Cap-go/capacitor-env/actions/runs/22053147490"
+  },
+  {
+    "repo": "capacitor-env",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:26:00Z",
+    "html_url": "https://github.com/Cap-go/capacitor-env/actions/runs/22053142129"
+  },
+  {
+    "repo": "capacitor-audiosession",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T08:00:43Z",
+    "html_url": "https://github.com/Cap-go/capacitor-audiosession/actions/runs/22054219171"
+  },
+  {
+    "repo": "capacitor-audiosession",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "push",
+    "updated_at": "2026-02-16T08:11:56Z",
+    "html_url": "https://github.com/Cap-go/capacitor-audiosession/actions/runs/22054218215"
+  },
+  {
+    "repo": "capacitor-audiosession",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:26:17Z",
+    "html_url": "https://github.com/Cap-go/capacitor-audiosession/actions/runs/22053038524"
+  },
+  {
+    "repo": "capacitor-audiosession",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/major-eslint-monorepo",
+    "event": "push",
+    "updated_at": "2026-02-16T07:12:11Z",
+    "html_url": "https://github.com/Cap-go/capacitor-audiosession/actions/runs/22053037579"
+  },
+  {
+    "repo": "capacitor-audiosession",
+    "name": "Build source code and test it",
+    "conclusion": "failure",
+    "status": "completed",
+    "branch": "renovate/ionic-team-capacitor-swift-pm-8.x",
+    "event": "pull_request",
+    "updated_at": "2026-02-16T07:11:32Z",
+    "html_url": "https://github.com/Cap-go/capacitor-audiosession/actions/runs/22053032961"
+  }
+]

@@ -1,0 +1,8 @@
+- capacitor-social-login: 11 recent red runs
+- capacitor-updater: 9 recent red runs
+- capacitor-background-geolocation: 7 recent red runs
+- capacitor-uploader: 6 recent red runs
+- capacitor-realtimekit: 6 recent red runs
+- capacitor-pdf-generator: 6 recent red runs
+- capacitor-navigation-bar: 6 recent red runs
+- capacitor-native-purchases: 6 recent red runs
