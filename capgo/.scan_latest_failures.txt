@@ -1,0 +1,6 @@
+- capacitor-plus | Sync Branches from Upstream | branch:plus | failure | 2026-02-18T05:30:24Z | https://github.com/Cap-go/capacitor-plus/actions/runs/22127897003
+- capacitor-plus | Sync Branches from Upstream | branch:plus | failure | 2026-02-17T05:29:17Z | https://github.com/Cap-go/capacitor-plus/actions/runs/22087091150
+- capacitor-camera-preview | Build source code and test it | branch:copilot/add-remove-letterboxing-option | failure | 2026-02-16T23:01:36Z | https://github.com/Cap-go/capacitor-camera-preview/actions/runs/22073574249
+- capacitor-plus | Sync Branches from Upstream | branch:plus | failure | 2026-02-16T05:32:06Z | https://github.com/Cap-go/capacitor-plus/actions/runs/22051311028
+- capacitor-plus | Sync Branches from Upstream | branch:plus | failure | 2026-02-15T05:27:40Z | https://github.com/Cap-go/capacitor-plus/actions/runs/22030351789
+- capacitor-plus | Sync Branches from Upstream | branch:plus | failure | 2026-02-14T05:21:06Z | https://github.com/Cap-go/capacitor-plus/actions/runs/22011845291

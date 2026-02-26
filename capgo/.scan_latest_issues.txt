@@ -1,0 +1,12 @@
+- [ISSUE] capacitor-health#32 (updated 2026-02-18T02:43:57Z): Feature Request: Additional Health Data Types for HealthKit/Health Connect Parity
+  https://github.com/Cap-go/capacitor-health/issues/32
+- [ISSUE] capacitor-nfc#13 (updated 2026-02-18T02:43:37Z): bug:
+  https://github.com/Cap-go/capacitor-nfc/issues/13
+- [ISSUE] capacitor-social-login#346 (updated 2026-02-18T02:43:22Z): Update FBSDKCoreKit/FBSDKLoginKit dependency from pinned 18.0.0 to ~> 18.0
+  https://github.com/Cap-go/capacitor-social-login/issues/346
+- [ISSUE] capacitor-barometer#1 (updated 2026-02-18T01:25:25Z): Works in background on ios but not android
+  https://github.com/Cap-go/capacitor-barometer/issues/1
+- [ISSUE] capacitor-social-login#192 (updated 2026-02-18T00:08:14Z): Exception raised during Facebook login verification process
+  https://github.com/Cap-go/capacitor-social-login/issues/192
+- [ISSUE] capacitor-social-login#332 (updated 2026-02-18T00:07:34Z): Question about adding more fields in accessTokenEndpoint params ; generic Oauth2
+  https://github.com/Cap-go/capacitor-social-login/issues/332

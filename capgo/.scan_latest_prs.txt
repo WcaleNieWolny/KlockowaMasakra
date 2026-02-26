@@ -1,0 +1,12 @@
+- [PR] capacitor-camera-preview#285 (updated 2026-02-18T03:38:58Z): chore(deps): update dependency eslint-plugin-jsdoc to v62
+  https://github.com/Cap-go/capacitor-camera-preview/pull/285
+- [PR] capacitor-health#37 (updated 2026-02-18T02:56:30Z): Add 12 health data types for HealthKit/Health Connect parity
+  https://github.com/Cap-go/capacitor-health/pull/37
+- [PR] capacitor-social-login#352 (updated 2026-02-18T02:50:00Z): Update Facebook SDK dependencies to use pessimistic version constraint
+  https://github.com/Cap-go/capacitor-social-login/pull/352
+- [PR] capacitor-document-scanner#12 (updated 2026-02-18T02:49:04Z): chore(deps): update dependency ionic-team/capacitor-swift-pm to from: "8.1.0"
+  https://github.com/Cap-go/capacitor-document-scanner/pull/12
+- [PR] capacitor-nfc#14 (updated 2026-02-18T02:48:46Z): Fix iOS NFCTagReaderSession blank tag detection and writability
+  https://github.com/Cap-go/capacitor-nfc/pull/14
+- [PR] capacitor-ivs-player#48 (updated 2026-02-18T00:39:04Z): chore(deps): lock file maintenance
+  https://github.com/Cap-go/capacitor-ivs-player/pull/48

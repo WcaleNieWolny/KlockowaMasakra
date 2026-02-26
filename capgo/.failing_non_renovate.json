@@ -1,0 +1,272 @@
+[
+  {
+    "repo": "capacitor-health",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-health-data-types",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-health/actions/runs/22124633793",
+    "updated_at": "2026-02-18T02:55:48Z"
+  },
+  {
+    "repo": "capacitor-health",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-health-data-types",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-health/actions/runs/22124601999",
+    "updated_at": "2026-02-18T02:54:18Z"
+  },
+  {
+    "repo": "capacitor-health",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-health-data-types",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-health/actions/runs/22124553144",
+    "updated_at": "2026-02-18T02:52:01Z"
+  },
+  {
+    "repo": "capacitor-health",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-health-data-types",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-health/actions/runs/22124517716",
+    "updated_at": "2026-02-18T02:50:18Z"
+  },
+  {
+    "repo": "capacitor-health",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-health-data-types",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-health/actions/runs/22124475533",
+    "updated_at": "2026-02-18T02:48:10Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/update-fbsdk-dependency-version",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22124448324",
+    "updated_at": "2026-02-18T02:46:51Z"
+  },
+  {
+    "repo": "capacitor-nfc",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-capacitor-dependency-issue",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-nfc/actions/runs/22124447954",
+    "updated_at": "2026-02-18T02:46:50Z"
+  },
+  {
+    "repo": "capacitor-barometer",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-background-pressure-events",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "url": "https://github.com/Cap-go/capacitor-barometer/actions/runs/22120749113",
+    "updated_at": "2026-02-18T02:45:25Z"
+  },
+  {
+    "repo": "capacitor-health",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-health-data-types",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-health/actions/runs/22124390359",
+    "updated_at": "2026-02-18T02:44:06Z"
+  },
+  {
+    "repo": "capacitor-nfc",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-capacitor-dependency-issue",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-nfc/actions/runs/22124383534",
+    "updated_at": "2026-02-18T02:43:46Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/update-fbsdk-dependency-version",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22124378769",
+    "updated_at": "2026-02-18T02:43:31Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-facebook-login-exception",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22121194951",
+    "updated_at": "2026-02-18T00:20:41Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-facebook-login-exception",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22121171294",
+    "updated_at": "2026-02-18T00:19:39Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-apple-sign-in-issue",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22121092402",
+    "updated_at": "2026-02-18T00:16:16Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-apple-sign-in-issue",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22121071232",
+    "updated_at": "2026-02-18T00:15:26Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-beta-dependency-issue",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120985156",
+    "updated_at": "2026-02-18T00:12:01Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-params-oauth",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120983127",
+    "updated_at": "2026-02-18T00:11:56Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-oauth2-uber-configuration",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120980593",
+    "updated_at": "2026-02-18T00:11:50Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-oauth2-uber-configuration",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120975668",
+    "updated_at": "2026-02-18T00:11:38Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-beta-dependency-issue",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120934929",
+    "updated_at": "2026-02-18T00:10:02Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-oauth2-uber-configuration",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120934594",
+    "updated_at": "2026-02-18T00:10:01Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-oauth2-uber-configuration",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120930256",
+    "updated_at": "2026-02-18T00:09:50Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-apple-sign-in-issue",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120928330",
+    "updated_at": "2026-02-18T00:09:46Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-facebook-login-exception",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120893837",
+    "updated_at": "2026-02-18T00:08:23Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-additional-params-oauth",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120877588",
+    "updated_at": "2026-02-18T00:07:43Z"
+  },
+  {
+    "repo": "capacitor-social-login",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-google-login-error",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-social-login/actions/runs/22120871136",
+    "updated_at": "2026-02-18T00:07:27Z"
+  },
+  {
+    "repo": "capacitor-photo-library",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-video-selection-error",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-photo-library/actions/runs/22120711082",
+    "updated_at": "2026-02-18T00:01:06Z"
+  },
+  {
+    "repo": "capacitor-barometer",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/fix-background-pressure-events",
+    "event": "pull_request",
+    "conclusion": "action_required",
+    "url": "https://github.com/Cap-go/capacitor-barometer/actions/runs/22120695838",
+    "updated_at": "2026-02-18T00:00:30Z"
+  },
+  {
+    "repo": "capacitor-camera-preview",
+    "workflow": "Build source code and test it",
+    "branch": "copilot/add-remove-letterboxing-option",
+    "event": "pull_request",
+    "conclusion": "failure",
+    "url": "https://github.com/Cap-go/capacitor-camera-preview/actions/runs/22073574249",
+    "updated_at": "2026-02-16T23:01:36Z"
+  },
+  {
+    "repo": "capacitor-appinsights",
+    "workflow": "Build and publish",
+    "branch": "8.0.17",
+    "event": "push",
+    "conclusion": "failure",
+    "url": "https://github.com/Cap-go/capacitor-appinsights/actions/runs/22053543832",
+    "updated_at": "2026-02-16T07:45:53Z"
+  }
+]

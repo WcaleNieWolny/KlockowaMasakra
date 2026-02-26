@@ -25,6 +25,7 @@ repositories {
     maven { url 'https://jitpack.io' }
     // Add spigotmc repo for paper-api
     maven { url = uri("https://hub.spigotmc.org/nexus/content/repositories/snapshots/") }
+    maven { url = uri("https://maven.reposilite.com/releases") }
 }
 
 tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).all {
@@ -34,7 +35,7 @@ tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile).all {
 }
 
 dependencies {
-    compileOnly("net.dzikoysk.funnyguilds:plugin:4.10.2")
+    compileOnly("net.dzikoysk.funnyguilds:plugin:4.14.0")
     compileOnly 'io.papermc.paper:paper-api:1.21.3-R0.1-SNAPSHOT'
     compileOnly('com.comphenix.protocol:ProtocolLib:5.3.0') {
         exclude group: 'org.bukkit'

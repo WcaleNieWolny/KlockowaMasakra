@@ -1,0 +1,230 @@
+[
+  {
+    "key": "Cap-go/capacitor-is-root#2",
+    "author": {
+      "id": "MDQ6VXNlcjY1NzM1NTcz",
+      "is_bot": false,
+      "login": "mattsputnikdigital",
+      "name": ""
+    },
+    "body": "The docs suggest doing this\n\nconst rootResult = await IsRoot.isRooted();\nif (rootResult.isRooted) {\n  console.log('Device is rooted');\n}\n\nBut it seems this is the correct way\n\nconst rootResult = await IsRoot.isRooted();\nif (rootResult.result) {\n  console.log('Device is rooted');\n}\n",
+    "comments": [],
+    "createdAt": "2026-01-07T16:30:43Z",
+    "labels": [],
+    "number": 2,
+    "state": "OPEN",
+    "title": "Docs seem to be wrong",
+    "updatedAt": "2026-01-07T16:30:43Z",
+    "url": "https://github.com/Cap-go/capacitor-is-root/issues/2"
+  },
+  {
+    "key": "Cap-go/capacitor-social-login#331",
+    "author": {
+      "id": "U_kgDOBmGJdQ",
+      "is_bot": false,
+      "login": "mathieuC-vigi",
+      "name": "MC"
+    },
+    "body": "Hello,\n\nI have a question about the Oauth2 configuration (https://github.com/Cap-go/capacitor-social-login?tab=readme-ov-file#oauth2-generic).\n\nI am trying to connect to Uber. I used “SocialLogin.initialize” with my Oauth2 data and “uber” as the key.\n```\nawait SocialLogin.initialize({\n     oauth2: {\n        uber: {\n            appId: environment.uberApplicationId,\n            authorizationBaseUrl: 'https://auth.uber.com/oauth/v2/authorize',\n            accessTokenEndpoint: 'https://auth.uber.com/oauth/v2/token',\n            redirectUrl: platform === \"web\" ? 'http://localhost:8100' : 'appRedirectUrlMobile',\n            additionalParameters: {\n              response_type: 'code',\n              prompt: 'login'\n            },\n            scope: 'profile',\n            pkceEnabled: true,\n            logsEnabled: true\n        }\n      }\n    })\n```\nThen I use “SocialLogin.login” when a user wants to connect to Uber. The Uber login window is fine and I can enter my credentials. \n```\nawait SocialLogin.login({\n      provider: 'oauth2',\n      options: {\n        providerId: 'uber'\n      }\n    }\n```\nThe problem occurs right after that, when I get this error:\n\n<img width=\"498\" height=\"157\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/905bd9e5-89f2-447a-ae65-81bff93f3b0e\" />\n\nI can't figure out where this problem is coming from, as if my “uber” configuration had disappeared.\n\nI have “capgo/capacitor-social-login” version 8.2.16.\n\nCan you help me?\nThank you.\n\n",
+    "comments": [
+      {
+        "author": "luizfranzon",
+        "createdAt": "2026-01-28T14:12:20Z",
+        "body": "same here",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/331#issuecomment-3811547259"
+      }
+    ],
+    "createdAt": "2026-01-27T15:43:20Z",
+    "labels": [],
+    "number": 331,
+    "state": "OPEN",
+    "title": "Question on a problem with generic oauth2",
+    "updatedAt": "2026-01-28T14:12:20Z",
+    "url": "https://github.com/Cap-go/capacitor-social-login/issues/331"
+  },
+  {
+    "key": "Cap-go/capacitor-social-login#332",
+    "author": {
+      "id": "U_kgDOBmGJdQ",
+      "is_bot": false,
+      "login": "mathieuC-vigi",
+      "name": "MC"
+    },
+    "body": "Hello,\n\nDuring my tests to integrate Uber via OAuth 2, I noticed that the parameters sent to the “accessTokenEndpoint” are only:\n```\nconst params = new URLSearchParams({\n            grant_type: 'authorization_code',\n            client_id: config.appId,\n            code,\n            redirect_uri: pending.redirectUri,\n        });\n```\n(in the exchangeAuthorizationCode function)\n\nHowever, for Uber, we need to add more information, such as a “client_secret”\n(Uber documentation link: https://developer.uber.com/docs/consumer-identity/guides/authorization-code-flow#step-2-oauth-/token-request-and-response)\n\nWould it be possible to add more parameters to the request? \nPerhaps another attribute in “SocialLogin.initialize” such as \"additionalParameters\", but only for the “accessTokenEndpoint” request? Or something else?\n\nThank you.",
+    "comments": [
+      {
+        "author": "luizfranzon",
+        "createdAt": "2026-02-03T13:01:42Z",
+        "body": "@mathieuC-vigi \nDid you manage to fix the \"configuration not found\" problem?",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/332#issuecomment-3841179853"
+      },
+      {
+        "author": "mathieuC-vigi",
+        "createdAt": "2026-02-04T08:37:12Z",
+        "body": "@luizfranzon \nif you are talking about issue #331 , I do not solved it, and I'm still waiting for an answer.",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/332#issuecomment-3846084881"
+      }
+    ],
+    "createdAt": "2026-01-27T16:02:33Z",
+    "labels": [],
+    "number": 332,
+    "state": "OPEN",
+    "title": "Question about adding more fields in accessTokenEndpoint params ; generic Oauth2",
+    "updatedAt": "2026-02-04T08:37:12Z",
+    "url": "https://github.com/Cap-go/capacitor-social-login/issues/332"
+  },
+  {
+    "key": "Cap-go/capacitor-social-login#311",
+    "author": {
+      "id": "MDQ6VXNlcjMzNDE2ODA0",
+      "is_bot": false,
+      "login": "BWHoeben",
+      "name": ""
+    },
+    "body": "Hello,\n\nI'm building a game-like app where users can store their progress in their Google-drive. I only use the Google drive to save the progress and high scores so that users can retrieve it if they ever switch to another device. I deduct from the documentation that since I do not have a back-end I have to use the `online`-mode. With the `online` mode there is no long-lived access token, so users have to reauthenticate often. I do not really understand why? Isn't it possible to retrieve a refresh token, store that using https://capgo.app/docs/plugins/persistent-account/ and keep using that so that the reauthentication isn't needed? \n\nMight be that I'm interpreting things wrong, so I'd like to hear your point of view.",
+    "comments": [
+      {
+        "author": "coderabbitai",
+        "createdAt": "2025-12-29T14:07:59Z",
+        "body": "<!-- This is an auto-generated issue plan by CodeRabbit -->\n\n\n### 📝 CodeRabbit Plan Mode\nGenerate an implementation plan and prompts that you can use with your favorite coding agent.\n\n- [ ] <!-- {\"checkboxId\": \"8d4f2b9c-3e1a-4f7c-a9b2-d5e8f1c4a7b9\"} --> Create Plan\n\n<details>\n<summary>Examples</summary>\n\n- [Example 1](https://github.com/coderabbitai/git-worktree-runner/issues/29#issuecomment-3589134556)\n- [Example 2](https://github.com/coderabbitai/git-worktree-runner/issues/12#issuecomment-3606665167)\n\n</details>\n\n---\n\n<details>\n<summary><b>🔗 Similar Issues</b></summary>\n\n**Possible Duplicates**\n- https://github.com/Cap-go/capacitor-social-login/issues/244\n\n**Related Issues**\n- https://github.com/Cap-go/capacitor-social-login/issues/190\n- https://github.com/Cap-go/capacitor-social-login/issues/158\n- https://github.com/Cap-go/capacitor-social-login/issues/35\n- https://github.com/Cap-go/capacitor-social-login/issues/280\n</details>\n<details>\n<summary><b>👤 Suggested Assignees</b></summary>\n\n- [sertal70](https://github.com/sertal70)\n- [vrokolos](https://github.com/vrokolos)\n- [Mendzyy](https://github.com/Mendzyy)\n- [AndrewBargan](https://github.com/AndrewBargan)\n- [prithvi-rumsan](https://github.com/prithvi-rumsan)\n</details>\n\n\n---\n<details>\n<summary> 🧪 Issue enrichment is currently in open beta.</summary>\n\n\nYou can configure auto-planning by selecting labels in the issue_enrichment configuration.\n\nTo disable automatic issue enrichment, add the following to your `.coderabbit.yaml`:\n```yaml\nissue_enrichment:\n  auto_enrich:\n    enabled: false\n```\n</details>\n\n💬 Have feedback or questions? Drop into our [discord](https://discord.gg/coderabbit)!",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/311#issuecomment-3696630109"
+      },
+      {
+        "author": "riderx",
+        "createdAt": "2026-01-05T00:55:55Z",
+        "body": "i think you are supposed to refresh the token @WcaleNieWolny ?",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/311#issuecomment-3708611232"
+      },
+      {
+        "author": "WcaleNieWolny",
+        "createdAt": "2026-01-05T04:57:18Z",
+        "body": "You are supposed to refresh the token, and it's done automatically via `getAuthorizationCode` (iOS only). \n\n<img width=\"1612\" height=\"892\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/5bda36cb-6a21-4e35-8ad5-d74b7ea229f1\" />\n\n<img width=\"2046\" height=\"1686\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/9f335876-a86d-4b27-b8ec-0385582fd95c\" />\n\nFor Android, it's not something we do, which is weird. I ask myself if there even is a native method for Google to refresh the token on Android",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/311#issuecomment-3708943153"
+      },
+      {
+        "author": "WcaleNieWolny",
+        "createdAt": "2026-01-05T05:01:08Z",
+        "body": "Hmm, the refresh is implemented on iOS only. It's really weird\n\n<img width=\"2068\" height=\"640\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c93fd270-8816-40e7-92da-11b008d3f2e1\" />\n\n<img width=\"598\" height=\"224\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/ea0c9493-32eb-44c7-9e80-645a8ba2cc4a\" />\n\nI think that on Android there simply isn't a dedicated method for refresh, and I was against using the same logic as we do in \"login\" as this would mean we risk making \"refresh\" as visible operation to the end-user, which would be quite bad. I think we can improve here\n\nWhat do you think: @riderx ",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/311#issuecomment-3708948392"
+      },
+      {
+        "author": "BWHoeben",
+        "createdAt": "2026-01-14T09:50:29Z",
+        "body": "Sorry for my late response, I was on holiday. Thank you for looking into this. I use the `SocialLogin.refresh` method, but indeed that does not work on android. So it would really help me if you could implement this 😃 ",
+        "url": "https://github.com/Cap-go/capacitor-social-login/issues/311#issuecomment-3748697099"
+      }
+    ],
+    "createdAt": "2025-12-29T14:07:42Z",
+    "labels": [],
+    "number": 311,
+    "state": "OPEN",
+    "title": "Question about online-mode and long lived access token",
+    "updatedAt": "2026-01-15T02:55:44Z",
+    "url": "https://github.com/Cap-go/capacitor-social-login/issues/311"
+  },
+  {
+    "key": "Cap-go/capacitor-inappbrowser#24",
+    "author": {
+      "id": "MDQ6VXNlcjI4MDM4MDI3",
+      "is_bot": false,
+      "login": "Gautammer",
+      "name": "Gautammer"
+    },
+    "body": "**Like this?** \r\n```\r\nvar pageContent = '<html><head></head><body><form id=\"loginForm\" action=\"' + url + '\" method=\"post\">' +\r\n    '<input type=\"hidden\" name=\"username\" value=\"' + this.userName + '\">' +\r\n    '<input type=\"hidden\" name=\"pwd\" value=\"' + this.decryptedPass + '\">' +\r\n    '<input type=\"hidden\" name=\"mobile_token\" value=\"123xyz\">' +\r\n    '</form> <script type=\"text/javascript\">document.getElementById(\"loginForm\").submit();</script></body></html>';\r\n\r\n\r\n  var pageContentUrl = 'data:text/html;base64,' + btoa(pageContent);\r\n  \r\n  InAppBrowser.open({\r\n     url:pageContentUrl,\r\n     headers:{\r\n        backgroundColor:'#ffffff'\r\n     },\r\n     isPresentAfterPageLoad:true\r\n  }).then(res=>{\r\n    console.log(res);\r\n  },err=>{\r\n    console.log(err);\r\n  })\r\n  \r\n```\r\n\r\nThanks :)",
+    "comments": [
+      {
+        "author": "riderx",
+        "createdAt": "2023-03-06T15:10:53Z",
+        "body": "Hello thanks for the answer i'm not sure it's supported by the native browser of platform, but the best is you to try !",
+        "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/24#issuecomment-1456315462"
+      }
+    ],
+    "createdAt": "2023-03-02T14:13:57Z",
+    "labels": [],
+    "number": 24,
+    "state": "OPEN",
+    "title": "Can i add text/html;ba64 as url?",
+    "updatedAt": "2026-02-16T15:42:23Z",
+    "url": "https://github.com/Cap-go/capacitor-inappbrowser/issues/24"
+  },
+  {
+    "key": "Cap-go/chrome-ext-for-capacitor#2",
+    "author": {
+      "is_bot": true,
+      "login": "app/renovate"
+    },
+    "body": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this repository on the Mend.io Web Portal](https://developer.mend.io/github/Cap-go/chrome-ext-for-capacitor).\n\n## Config Migration Needed\n\n - [ ] <!-- create-config-migration-pr --> Select this checkbox to let Renovate create an automated Config Migration PR.\n\n## Pending Branch Automerge\n\nThe following updates await pending status checks before automerging. To abort the branch automerge and create a PR instead, click on a checkbox below.\n\n - [ ] <!-- approvePr-branch=renovate/lock-file-maintenance -->chore(deps): lock file maintenance\n\n## Open\n\nThe following updates have all been created. To force a retry/rebase of any, click on a checkbox below.\n\n - [ ] <!-- rebase-branch=renovate/npm-esbuild-vulnerability -->[chore(deps): update dependency esbuild to ^0.25.0 [security]](../pull/54)\n - [ ] <!-- rebase-branch=renovate/chrome-0.x -->[chore(deps): update dependency @types/chrome to ^0.1.0](../pull/4)\n - [ ] <!-- rebase-branch=renovate/major-capacitor-monorepo -->[chore(deps): update dependency @capacitor/core to v8](../pull/49)\n - [ ] <!-- rebase-branch=renovate/major-tailwindcss-monorepo -->[chore(deps): update dependency tailwindcss to v4](../pull/51)\n - [ ] <!-- rebase-all-open-prs -->**Click on this checkbox to rebase all open PRs at once**\n\n## Detected Dependencies\n\n<details><summary>npm (1)</summary>\n<blockquote>\n\n<details><summary>package.json (8)</summary>\n\n - `archiver ^7.0.1`\n - `@capacitor/core ^6.1.0` → [Updates: `^8.0.0`]\n - `@types/chrome ^0.0.268` → [Updates: `^0.1.0`]\n - `@vercel/ncc ^0.38.1`\n - `autoprefixer ^10.4.19`\n - `esbuild ^0.23.0` → [Updates: `^0.25.0`]\n - `postcss ^8.4.39`\n - `tailwindcss ^3.4.4` → [Updates: `^4.0.0`]\n\n</details>\n\n</blockquote>\n</details>\n\n---\n\n- [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository\n\n",
+    "comments": [],
+    "createdAt": "2024-07-10T11:03:08Z",
+    "labels": [],
+    "number": 2,
+    "state": "OPEN",
+    "title": "Dependency Dashboard",
+    "updatedAt": "2026-02-16T03:07:38Z",
+    "url": "https://github.com/Cap-go/chrome-ext-for-capacitor/issues/2"
+  },
+  {
+    "key": "Cap-go/tailwind-capacitor#2",
+    "author": {
+      "is_bot": true,
+      "login": "app/renovate"
+    },
+    "body": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this repository on the Mend.io Web Portal](https://developer.mend.io/github/Cap-go/tailwind-capacitor).\n\n## Config Migration Needed\n\n - [ ] <!-- create-config-migration-pr --> Select this checkbox to let Renovate create an automated Config Migration PR.\n\n## Awaiting Schedule\n\nThe following updates are awaiting their schedule. To get an update now, click on a checkbox below.\n\n - [ ] <!-- unschedule-branch=renovate/lock-file-maintenance -->chore(deps): lock file maintenance\n\n## Detected Dependencies\n\n<details><summary>npm (1)</summary>\n<blockquote>\n\n<details><summary>package.json (1)</summary>\n\n - `tailwindcss ^4.0.0`\n\n</details>\n\n</blockquote>\n</details>\n\n---\n\n- [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository\n\n",
+    "comments": [],
+    "createdAt": "2024-07-10T11:03:20Z",
+    "labels": [],
+    "number": 2,
+    "state": "OPEN",
+    "title": "Dependency Dashboard",
+    "updatedAt": "2026-02-16T06:58:56Z",
+    "url": "https://github.com/Cap-go/tailwind-capacitor/issues/2"
+  },
+  {
+    "key": "Cap-go/hono-r2-tus-uploader#2",
+    "author": {
+      "is_bot": true,
+      "login": "app/renovate"
+    },
+    "body": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this repository on the Mend.io Web Portal](https://developer.mend.io/github/Cap-go/hono-r2-tus-uploader).\n\nThis repository currently has no open or pending branches.\n\n## Detected Dependencies\n\n<details><summary>bun (1)</summary>\n<blockquote>\n\n<details><summary>package.json (4)</summary>\n\n - `hono ^4.6.3`\n - `@cloudflare/workers-types ^4.20240925.0`\n - `tus-js-client ^4.2.3`\n - `typescript ^5.0.0`\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>github-actions (1)</summary>\n<blockquote>\n\n<details><summary>.github/workflows/deploy.yml (2)</summary>\n\n - `actions/checkout v6`\n - `cloudflare/wrangler-action v3`\n\n</details>\n\n</blockquote>\n</details>\n\n---\n\n- [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository\n\n",
+    "comments": [],
+    "createdAt": "2024-10-02T17:53:14Z",
+    "labels": [],
+    "number": 2,
+    "state": "OPEN",
+    "title": "Dependency Dashboard",
+    "updatedAt": "2026-02-03T15:24:00Z",
+    "url": "https://github.com/Cap-go/hono-r2-tus-uploader/issues/2"
+  },
+  {
+    "key": "Cap-go/worker-invoices#3",
+    "author": {
+      "is_bot": true,
+      "login": "app/renovate"
+    },
+    "body": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.<br>[View this repository on the Mend.io Web Portal](https://developer.mend.io/github/Cap-go/worker-invoices).\n\n## Open\n\nThe following updates have all been created. To force a retry/rebase of any, click on a checkbox below.\n\n - [ ] <!-- rebase-branch=renovate/npm-jspdf-vulnerability -->[fix(deps): update dependency jspdf to v4 [security]](../pull/9)\n - [ ] <!-- rebase-branch=renovate/resend-6.x -->[fix(deps): update dependency resend to v6](../pull/5)\n - [ ] <!-- rebase-branch=renovate/stripe-20.x -->[fix(deps): update dependency stripe to v20](../pull/7)\n - [ ] <!-- rebase-all-open-prs -->**Click on this checkbox to rebase all open PRs at once**\n\n## Detected Dependencies\n\n<details><summary>bun (1)</summary>\n<blockquote>\n\n<details><summary>package.json (8)</summary>\n\n - `@cloudflare/puppeteer ^1.0.2`\n - `hono ^4.7.7`\n - `jspdf ^3.0.1` → [Updates: `^4.1.0`]\n - `resend ^4.0.0` → [Updates: `^6.0.0`]\n - `stripe ^18.1.0` → [Updates: `^20.0.0`]\n - `wrangler ^4.14.1`\n - `typescript ^5.8.3`\n - `@cloudflare/workers-types ^4.20250428.0`\n\n</details>\n\n</blockquote>\n</details>\n\n---\n\n- [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository\n\n",
+    "comments": [],
+    "createdAt": "2025-05-07T10:46:57Z",
+    "labels": [],
+    "number": 3,
+    "state": "OPEN",
+    "title": "Dependency Dashboard",
+    "updatedAt": "2026-02-02T21:58:07Z",
+    "url": "https://github.com/Cap-go/worker-invoices/issues/3"
+  },
+  {
+    "key": "Cap-go/demo-app#4",
+    "author": {
+      "is_bot": true,
+      "login": "app/renovate"
+    },
+    "body": "This issue lists Renovate updates and detected dependencies. Read the [Dependency Dashboard](https://docs.renovatebot.com/key-concepts/dashboard/) docs to learn more.\n\n## Awaiting Schedule\n\nThese updates are awaiting their schedule. Click on a checkbox to get an update now.\n\n - [ ] <!-- unschedule-branch=renovate/capgo-capacitor-updater-6.x -->fix(deps): update dependency @capgo/capacitor-updater to v6.0.59\n - [ ] <!-- unschedule-branch=renovate/com.google.gms-google-services-4.x -->fix(deps): update dependency com.google.gms:google-services to v4.4.2\n - [ ] <!-- unschedule-branch=renovate/pnpm-9.x -->chore(deps): update pnpm to v9.7.0\n - [ ] <!-- unschedule-branch=renovate/androidxappcompatversion -->fix(deps): update dependency androidx.appcompat:appcompat to v1.7.0\n - [ ] <!-- unschedule-branch=renovate/androidxespressocoreversion -->fix(deps): update dependency androidx.test.espresso:espresso-core to v3.6.1\n - [ ] <!-- unschedule-branch=renovate/androidxjunitversion -->fix(deps): update dependency androidx.test.ext:junit to v1.2.1\n - [ ] <!-- unschedule-branch=renovate/actions-setup-node-4.x -->chore(deps): update actions/setup-node action to v4\n - [ ] <!-- unschedule-branch=renovate/vue-eslint-config-typescript-13.x -->chore(deps): update dependency @vue/eslint-config-typescript to v13\n - [ ] <!-- unschedule-branch=renovate/major-eslint-monorepo -->chore(deps): update dependency eslint to v9\n - [ ] <!-- unschedule-branch=renovate/ionic-vue-8.x -->fix(deps): update dependency @ionic/vue to v8\n - [ ] <!-- unschedule-branch=renovate/ionic-vue-router-8.x -->fix(deps): update dependency @ionic/vue-router to v8\n\n## Open\n\nThese updates have all been created already. Click a checkbox below to force a retry/rebase of any.\n\n - [ ] <!-- rebase-branch=renovate/gradle-8.x -->[chore(deps): update dependency gradle to v8.9](../pull/19)\n - [ ] <!-- rebase-branch=renovate/com.android.tools.build-gradle-8.x -->[fix(deps): update dependency com.android.tools.build:gradle to v8.5.2](../pull/23)\n - [ ] <!-- rebase-branch=renovate/actions-checkout-4.x -->[chore(deps): update actions/checkout action to v4](../pull/34)\n - [ ] <!-- rebase-branch=renovate/cypress-13.x -->[chore(deps): update dependency cypress to v13](../pull/33)\n - [ ] <!-- rebase-branch=renovate/major-typescript-eslint-monorepo -->[chore(deps): update typescript-eslint monorepo to v8 (major)](../pull/32) (`@typescript-eslint/eslint-plugin`, `@typescript-eslint/parser`)\n - [ ] <!-- rebase-branch=renovate/lock-file-maintenance -->[chore(deps): lock file maintenance](../pull/28)\n - [ ] <!-- rebase-all-open-prs -->**Click on this checkbox to rebase all open PRs at once**\n\n## Detected dependencies\n\n<details><summary>cocoapods</summary>\n<blockquote>\n\n<details><summary>ios/App/Podfile</summary>\n\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>github-actions</summary>\n<blockquote>\n\n<details><summary>.github/workflows/test.yml</summary>\n\n - `actions/checkout v3`\n - `pnpm/action-setup v2`\n - `actions/setup-node v3`\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>gradle</summary>\n<blockquote>\n\n<details><summary>android/gradle.properties</summary>\n\n\n</details>\n\n<details><summary>android/capacitor.settings.gradle</summary>\n\n\n</details>\n\n<details><summary>android/settings.gradle</summary>\n\n\n</details>\n\n<details><summary>android/variables.gradle</summary>\n\n - `androidx.core:core-splashscreen 1.0.1`\n - `androidx.coordinatorlayout:coordinatorlayout 1.2.0`\n - `androidx.appcompat:appcompat 1.6.1`\n - `junit:junit 4.13.2`\n - `androidx.test.ext:junit 1.1.5`\n - `androidx.test.espresso:espresso-core 3.5.1`\n\n</details>\n\n<details><summary>android/build.gradle</summary>\n\n - `com.android.tools.build:gradle 8.2.1`\n - `com.google.gms:google-services 4.4.0`\n\n</details>\n\n<details><summary>android/app/capacitor.build.gradle</summary>\n\n\n</details>\n\n<details><summary>android/app/build.gradle</summary>\n\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>gradle-wrapper</summary>\n<blockquote>\n\n<details><summary>android/gradle/wrapper/gradle-wrapper.properties</summary>\n\n - `gradle 8.2.1`\n\n</details>\n\n</blockquote>\n</details>\n\n<details><summary>npm</summary>\n<blockquote>\n\n<details><summary>package.json</summary>\n\n - `@capacitor/android ^6.1.2`\n - `@capacitor/app ^6.0.1`\n - `@capacitor/core ^6.1.2`\n - `@capacitor/haptics ^6.0.1`\n - `@capacitor/ios ^6.1.2`\n - `@capacitor/keyboard ^6.0.2`\n - `@capacitor/splash-screen ^6.0.2`\n - `@capacitor/status-bar ^6.0.1`\n - `@capgo/capacitor-updater 6.0.4`\n - `@ionic/vue ^6.7.5`\n - `@ionic/vue-router ^6.7.5`\n - `core-js ^3.38.0`\n - `ionicons ^7.4.0`\n - `vue ^3.4.37`\n - `vue-router ^4.4.3`\n - `@capacitor/cli ^6.1.2`\n - `@typescript-eslint/eslint-plugin ^5.62.0`\n - `@typescript-eslint/parser ^5.62.0`\n - `@vue/cli-plugin-babel ^5.0.8`\n - `@vue/cli-plugin-e2e-cypress ^5.0.8`\n - `@vue/cli-plugin-eslint ^5.0.8`\n - `@vue/cli-plugin-router ^5.0.8`\n - `@vue/cli-plugin-typescript ^5.0.8`\n - `@vue/cli-service ^5.0.8`\n - `@vue/eslint-config-typescript ^11.0.3`\n - `@vue/test-utils ^2.4.6`\n - `cypress ^9.7.0`\n - `eslint ^8.57.0`\n - `eslint-plugin-vue ^9.27.0`\n - `typescript ^5.5.4`\n - `pnpm 9.5.0+sha512.140036830124618d624a2187b50d04289d5a087f326c9edfc0ccd733d76c4f52c3a313d4fc148794a2a9d81553016004e6742e8cf850670268a7387fc220c903`\n\n</details>\n\n</blockquote>\n</details>\n\n---\n\n- [ ] <!-- manual job -->Check this box to trigger a request for Renovate to run again on this repository\n\n",
+    "comments": [],
+    "createdAt": "2022-11-22T06:28:33Z",
+    "labels": [],
+    "number": 4,
+    "state": "OPEN",
+    "title": "Dependency Dashboard",
+    "updatedAt": "2024-08-11T17:34:43Z",
+    "url": "https://github.com/Cap-go/demo-app/issues/4"
+  }
+]

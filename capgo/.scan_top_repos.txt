@@ -1,0 +1,2 @@
+- capacitor-plus: 5 recent red runs
+- capacitor-camera-preview: 1 recent red runs
